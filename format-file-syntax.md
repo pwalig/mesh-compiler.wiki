@@ -5,9 +5,9 @@ Format file consists of `preamble` and `buffers`.
 1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.  
 Each `buffer` has it's own `preamble` and `field` definitions.  
 File structure is as follows: 
-``` 
-preamble  
-buffer_preamble field field field  
+``` .format
+preamble
+buffer_preamble field field field
 buffer_preamble field field
 buffer_preamble field field field field
 ```
@@ -34,22 +34,24 @@ Additionally `key-words` might have attached `size` and `counting base` specific
 # Fields
 Field definition consists of a `type` indicator and `value` or `suffix`.  
 Available `types`:
-* `i` - indice
-* `v` - vertex
-* `n` - normal
-* `t` - tangent
-* `b` - bitangent
-* `c` - texture coordinate / uv set 0
-* `0` - uv set 0
-* `1` - uv set 1
-* `2` - uv set 2
-* `3` - uv set 3
-* `4` - uv set 3
-* `5` - uv set 5
-* `6` - uv set 6
-* `7` - uv set 7
-* `f` - 4 byte floating point value
-* `u` - 4 byte unsigned integer value
+* `variable types`:
+  * `i` - indice
+  * `v` - vertex
+  * `n` - normal
+  * `t` - tangent
+  * `b` - bitangent
+  * `c` - texture coordinate / uv set 0
+  * `0` - uv set 0
+  * `1` - uv set 1
+  * `2` - uv set 2
+  * `3` - uv set 3
+  * `4` - uv set 3
+  * `5` - uv set 5
+  * `6` - uv set 6
+  * `7` - uv set 7
+* `constant value types`:
+  * `f` - 4 byte floating point value
+  * `u` - 4 byte unsigned integer value
 
 Available `suffixes`:
 * `x` - 1st component
@@ -66,6 +68,10 @@ Available `suffixes`:
 * `u` - 1st component
 * `v` - 2nd component
 * `w` - 3rd component
+
+`variable type` field must be paired with a suffix (eg. `vx` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`ny`, `ng`, `n1` are equivalent - each defines 2nd or y component of normal vector).
+
+`constant value type` field must be followed by a value (eg. `u213` - constant value of 213, or `f0.125` - constant value of 0.125).
 
 # Examples
 ## #1
