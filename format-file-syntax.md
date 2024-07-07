@@ -12,8 +12,10 @@ buffer_preamble field field
 buffer_preamble field field field field
 ```
 
-# Preambles
+## Preambles
 Preambles can be constructed form a set of `keywords`.  
+Each `key-word` determines one `value` that will be written to the output file in a binary form.  
+Functionality of `key-words` depends on weather they describe `buffer` preamble or main `preamble`.  
 Available `key-words`:
   * `buffc`
   * `buffs`
@@ -25,5 +27,9 @@ Available `key-words`:
   * `fieldc`
   * `fields`
 
-# Fields
+### Size and counting base
+Additionally `key-words` might have attached `size` and `counting base` specification: eg. `buffc2` or `buffs4_4`.  
+`size` determines on how many bytes should the `value` be written. `counting base` allows to reduce the `value` - `value` will be divided by `counting base`. `counting base` is only applicable to `size values` ( the ones ending with `s` eg. `buffs` )
+
+## Fields
 Field definition consist of a `type` indicator and `value` or `suffix`
