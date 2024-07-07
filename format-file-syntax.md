@@ -49,6 +49,6 @@ File above will produce:
 * list of vertices in homogeneous coordinates
 * list of normals in homogeneous coordinates
 * list of texture coordinates form texture set 0
-* list of inverted TBN matrices
+* list of inverted TBN matrices in column major storage format
 
 Before each list the amount of values to read will be appended
