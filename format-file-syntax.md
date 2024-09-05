@@ -55,8 +55,16 @@ Available `types`:
   * `6` - uv set 6
   * `7` - uv set 7
 * `constant value types`:
-  * `f` - 4 byte floating point value
-  * `u` - 4 byte unsigned integer value
+  * `J` - 1 byte character
+  * `S` - 2 byte integer
+  * `I` - 4 byte integer
+  * `L` - 8 byte integer
+  * `T` - 2 byte unsigned integer
+  * `U` - 4 byte unsigned integer
+  * `M` - 8 byte unsigned integer
+  * `f` - 2 byte floating point
+  * `d` - 4 byte floating point
+  * `l` - 4 or 8 byte (depending on compiler) floating point
 
 Available `suffixes`:
 * `x` - 1st component
@@ -76,7 +84,7 @@ Available `suffixes`:
 
 `variable type` field must be paired with a suffix (eg. `vx` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`ny`, `ng`, `n1` are equivalent - each defines 2nd or y component of normal vector).
 
-`constant value type` field must be followed by a value (eg. `u213` - constant value of 213, or `f0.125` - constant value of 0.125).
+`constant value type` field must be followed by a value (eg. `U213` - constant value of 213, `f0.125` - constant value of 0.125, or Ja - character 'a').
 
 # Examples
 ## #1
