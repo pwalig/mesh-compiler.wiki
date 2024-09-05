@@ -19,15 +19,15 @@ Preambles can be constructed form a set of `key-words` and `constants`.
 Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
 Functionality of `key-words` depends on weather they describe `buffer_preamble` or main `preamble`.  
 Available `key-words`:
-  * `buffc`
-  * `buffs`
-  * `entrya`
-  * `entryc`
-  * `entrys`
-  * `fielda`
-  * `fielde`
-  * `fieldc`
-  * `fields`
+  * [`buffc`](https://github.com/pwalig/mesh-compiler/wiki/buffc)
+  * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs)
+  * [`entrya`](https://github.com/pwalig/mesh-compiler/wiki/entrya)
+  * [`entryc`](https://github.com/pwalig/mesh-compiler/wiki/entryc)
+  * [`entrys`](https://github.com/pwalig/mesh-compiler/wiki/entrys)
+  * [`fielda`](https://github.com/pwalig/mesh-compiler/wiki/fielda)
+  * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fielde)
+  * [`fieldc`](https://github.com/pwalig/mesh-compiler/wiki/fieldc)
+  * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields)
 
 `Values` will be written to the output file in the same order as their corresponding `key-words` are written in `.format` file.
 
