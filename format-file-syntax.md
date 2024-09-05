@@ -13,9 +13,9 @@ buffer_preamble field field field field
 ```
 
 # Preambles
-Preambles can be constructed form a set of `keywords`.  
-Each `key-word` determines one `value` that will be written to the output file in a binary form.  
-Functionality of `key-words` depends on weather they describe `buffer` preamble or main `preamble`.  
+Preambles can be constructed form a set of `key-words`.  
+Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
+Functionality of `key-words` depends on weather they describe `buffer_preamble` or main `preamble`.  
 Available `key-words`:
   * `buffc`
   * `buffs`
