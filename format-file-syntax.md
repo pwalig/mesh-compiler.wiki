@@ -54,6 +54,14 @@ Available `types`:
   * `5` - uv set 5
   * `6` - uv set 6
   * `7` - uv set 7
+  * `A` - vertex color 0
+  * `B` - vertex color 1
+  * `C` - vertex color 2
+  * `D` - vertex color 3
+  * `E` - vertex color 4
+  * `F` - vertex color 5
+  * `G` - vertex color 6
+  * `H` - vertex color 7
 * `constant value types`:
   * `J` - 1 byte character
   * `S` - 2 byte integer
