@@ -27,7 +27,7 @@ or with flags:
 `> q` - closes application
 
 ## .format file
-`.format` files determine the structure of the output file. See [[format file syntax]] for more information about `.format` files.
+`.format` files determine the structure of the output file. Meaning what data to extract from input file and in what order / configuration to write that data to output file. See [[format file syntax]] for more information about `.format` files.
 
 ## Pattern file naming
 Single program call can produce numerous output files hence the need for pattern file naming.
