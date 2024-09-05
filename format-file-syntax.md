@@ -3,7 +3,7 @@
 # File structure
 Format file consists of `preamble` and `buffers`.  
 1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.  
-Each `buffer` has it's own `preamble` and `field` definitions.  
+Each `buffer` has it's own `preamble` and `field` definitions. `Buffer preamble` must be entirely described before any of the `field` definitions. The cannot be mixed up.  
 File structure is as follows: 
 ``` .format
 preamble
@@ -58,20 +58,6 @@ Available `constant value types`:
 
 `constants` will be written to the output file exactly as defined in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to `field counting rules` (depending on other `fields` declared as `variable types`)
 
-# Buffer end specifier
-Because constants can be declared everywhere it not always must be obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
-```.format
-
-buffs4_4 float:0.5 vertex.x
-```
-Where does the `float:0.5` belong. In situations like these `constants` are by default assigned to `preamble` definition.  
-If you would like to incorporate such constant into `fields` definitions use `buffer end specifier`: `;`. 
-```.format
-
-buffs4_4 ; float:0.5 vertex.x
-```
-In example above `float:0.5` is a `field` definition. `Buffer end specifier` must by separated by whitespace characters.
-
 # Fields
 Field definition consists of a `type` indicator and `value` or `suffix`. `type` can be either a `variable type` or a `constant type` (only 4 byte constants are supported)  
 Available `types`:
@@ -123,6 +109,21 @@ Available `suffixes`:
 `variable type` `field` must be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
 
 At least one of the `fields` in a `buffer` must be of a `variable type`. `Buffer` with `fields` of only `constants` will return a `buffer of only constants` error.
+
+# Buffer end specifier
+Because constants can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
+```.format
+
+buffs4_4 float:0.5 vertex.x
+```
+Where does the `float:0.5` belong. In situations like these `constants` are by default assigned to `preamble` definition.  
+If you would like to incorporate such constant into `fields` definitions use `buffer end specifier`: `;`. 
+```.format
+
+buffs4_4 ; float:0.5 vertex.x
+```
+In example above `float:0.5` is a `field` definition. `Buffer end specifier` must by separated by whitespace characters.
+
 
 # Examples
 ## #1
