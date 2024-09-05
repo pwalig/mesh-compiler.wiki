@@ -40,21 +40,21 @@ You cannot specify `counting base` without specifying `size`. For example `buffs
 Field definition consists of a `type` indicator and `value` or `suffix`.  
 Available `types`:
 * `variable types`:
-  * `i` - indice
-  * `v` - vertex
-  * `n` - normal
-  * `t` - tangent
-  * `b` - bitangent
-  * `c` - texture coordinate / uv set 0
-  * `0` - uv set 0
-  * `1` - uv set 1
-  * `2` - uv set 2
-  * `3` - uv set 3
-  * `4` - uv set 3
-  * `5` - uv set 5
-  * `6` - uv set 6
-  * `7` - uv set 7
-  * `A` - vertex color 0
+  * `i`, `indice` - indice
+  * `v`, `vertex` - vertex
+  * `n`, `normal` - normal
+  * `t`, `tangent` - tangent
+  * `b`, `bitangent` - bitangent
+  * `tex_coord` - texture coordinate / uv set 0
+  * `uv0` - uv set 0
+  * `uv1` - uv set 1
+  * `uv2` - uv set 2
+  * `uv3` - uv set 3
+  * `uv4` - uv set 3
+  * `uv5` - uv set 5
+  * `uv6` - uv set 6
+  * `uv7` - uv set 7
+  * `vertex_color0` - vertex color 0
   * `B` - vertex color 1
   * `C` - vertex color 2
   * `D` - vertex color 3
@@ -63,16 +63,16 @@ Available `types`:
   * `G` - vertex color 6
   * `H` - vertex color 7
 * `constant value types`:
-  * `J` - 1 byte character
-  * `S` - 2 byte integer
-  * `I` - 4 byte integer
-  * `L` - 8 byte integer
-  * `T` - 2 byte unsigned integer
-  * `U` - 4 byte unsigned integer
-  * `M` - 8 byte unsigned integer
-  * `f` - 2 byte floating point
-  * `d` - 4 byte floating point
-  * `l` - 4 or 8 byte (depending on compiler) floating point
+  * `char` - 1 byte character
+  * `short`, `int2` - 2 byte integer
+  * `int`, `int4` - 4 byte integer
+  * `long`, `int8` - 8 byte integer
+  * `ushort`, `unsigned_short`, `uint2`, `unsigned_int2` - 2 byte unsigned integer
+  * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
+  * `ulong`, `unsigned_long`, `uint8`, `unsigned_int8` - 8 byte unsigned integer
+  * `float` - 4 byte floating point
+  * `double` - 8 byte floating point
+  * `long_double` - 8 or 16 byte (depending on compiler) floating point
 
 Available `suffixes`:
 * `x` - 1st component
@@ -90,19 +90,19 @@ Available `suffixes`:
 * `v` - 2nd component
 * `w` - 3rd component
 
-`variable type` field must be paired with a suffix (eg. `vx` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`ny`, `ng`, `n1` are equivalent - each defines 2nd or y component of normal vector).
+`variable type` field must be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
 
-`constant value type` field must be followed by a value (eg. `U213` - constant value of 213, `f0.125` - constant value of 0.125, or Ja - character 'a').
+`constant value type` field must be followed by `:` and a value (eg. uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or char:a - character 'a').
 
 # Examples
 ## #1
 ``` .format
 
-fielde i0 i1 i2
-fielde vx vy vz f1.0
-fielde nx ny nz f0.0
-fielde 0x 0y
-fielde tx bx nx ty by ny tz bz nz
+fielde i.0 i.1 i.2
+fielde v.x v.y v.z float:1.0
+fielde n.x n.y n.z float:0.0
+fielde 0.x 0.y
+fielde t.x b.x n.x t.y b.y n.y t.z b.z n.z
 ```
 File above will produce:
 * index list
