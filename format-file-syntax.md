@@ -31,6 +31,11 @@ Available `key-words`:
 Additionally `key-words` might have attached `size` and `counting base` specification: eg. `buffc2` or `buffs4_4`.  
 `size` determines on how many bytes should the `value` be written. `counting base` allows to reduce the `value` - `value` will be divided by `counting base`. `counting base` is only applicable to `size values` ( the ones ending with `s` eg. `buffs` )
 
+Available `size`s and `counting base`s are: `1`, `2`, `4` and `8`.
+
+By default (if not explicitly specified) `size` and `counting base` are set to 4.  
+You cannot specify `counting base` without specifying `size`. For example `buffs_4` will return unknown statement error.
+
 # Fields
 Field definition consists of a `type` indicator and `value` or `suffix`.  
 Available `types`:
