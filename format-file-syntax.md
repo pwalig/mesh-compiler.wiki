@@ -92,7 +92,7 @@ Available `suffixes`:
 
 `variable type` field must be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
 
-`constant value type` field must be followed by `:` and a value (eg. uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or char:a - character 'a').
+`constant value type` field must be followed by `:` and a value (eg. `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a').
 
 # Examples
 ## #1
