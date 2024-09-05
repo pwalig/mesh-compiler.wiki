@@ -13,7 +13,7 @@ buffer_preamble field field field field
 ```
 
 # Preambles
-Preambles can be constructed form a set of `key-words`.  
+Preambles can be constructed form a set of `key-words` snd `constants`.  
 Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
 Functionality of `key-words` depends on weather they describe `buffer_preamble` or main `preamble`.  
 Available `key-words`:
@@ -27,6 +27,10 @@ Available `key-words`:
   * `fieldc`
   * `fields`
 
+`Values` will be written to the output file in the same order as their corresponding `key-words` are written in `.format` file.
+
+For information on what `values` exactly each of the `key-words` will write to the output file visit dedicated pages.
+
 ## Size and counting base
 Additionally `key-words` might have attached `size` and `counting base` specification: eg. `buffc2` or `buffs4_4`.  
 `size` determines on how many bytes should the `value` be written. `counting base` allows to reduce the `value` - `value` will be divided by `counting base`. `counting base` is only applicable to `size values` ( the ones ending with `s` eg. `buffs` )
@@ -36,8 +40,25 @@ Available `size`s and `counting base`s are: `1`, `2`, `4` and `8`.
 By default (if not explicitly specified) `size` and `counting base` are set to 4.  
 You cannot specify `counting base` without specifying `size`. For example `buffs_4` will return unknown statement error.
 
+# Constants
+Available `constant value types`:
+  * `char` - 1 byte character
+  * `short`, `int2` - 2 byte integer
+  * `int`, `int4` - 4 byte integer
+  * `long`, `int8` - 8 byte integer
+  * `ushort`, `unsigned_short`, `uint2`, `unsigned_int2` - 2 byte unsigned integer
+* `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
+  * `ulong`, `unsigned_long`, `uint8`, `unsigned_int8` - 8 byte unsigned integer
+  * `float` - 4 byte floating point
+  * `double` - 8 byte floating point
+  * `long_double` - 8 or 16 byte (depending on compiler) floating point
+
+`constant value type` must be followed by `:` and a value (eg. `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a').
+
+`constants` will be written to the output file exactly as defined in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to `field counting rules` (depending on declared `variable types`)
+
 # Fields
-Field definition consists of a `type` indicator and `value` or `suffix`.  
+Field definition consists of a `type` indicator and `value` or `suffix`. `type` can be either a `variable type` or a `constant type` (only 4 byte constants are supported)  
 Available `types`:
 * `variable types`:
   * `i`, `indice` - indice
@@ -63,16 +84,10 @@ Available `types`:
   * `vertex_color6` - vertex color 6
   * `vertex_color7` - vertex color 7
 * `constant value types`:
-  * `char` - 1 byte character
-  * `short`, `int2` - 2 byte integer
   * `int`, `int4` - 4 byte integer
-  * `long`, `int8` - 8 byte integer
-  * `ushort`, `unsigned_short`, `uint2`, `unsigned_int2` - 2 byte unsigned integer
   * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
-  * `ulong`, `unsigned_long`, `uint8`, `unsigned_int8` - 8 byte unsigned integer
   * `float` - 4 byte floating point
   * `double` - 8 byte floating point
-  * `long_double` - 8 or 16 byte (depending on compiler) floating point
 
 Available `suffixes`:
 * `x` - 1st component
@@ -91,8 +106,6 @@ Available `suffixes`:
 * `w` - 3rd component
 
 `variable type` field must be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
-
-`constant value type` field must be followed by `:` and a value (eg. `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a').
 
 # Examples
 ## #1
