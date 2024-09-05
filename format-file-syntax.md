@@ -55,13 +55,13 @@ Available `types`:
   * `uv6` - uv set 6
   * `uv7` - uv set 7
   * `vertex_color0` - vertex color 0
-  * `B` - vertex color 1
-  * `C` - vertex color 2
-  * `D` - vertex color 3
-  * `E` - vertex color 4
-  * `F` - vertex color 5
-  * `G` - vertex color 6
-  * `H` - vertex color 7
+  * `vertex_color1` - vertex color 1
+  * `vertex_color2` - vertex color 2
+  * `vertex_color3` - vertex color 3
+  * `vertex_color4` - vertex color 4
+  * `vertex_color5` - vertex color 5
+  * `vertex_color6` - vertex color 6
+  * `vertex_color7` - vertex color 7
 * `constant value types`:
   * `char` - 1 byte character
   * `short`, `int2` - 2 byte integer
@@ -101,7 +101,7 @@ Available `suffixes`:
 fielde i.0 i.1 i.2
 fielde v.x v.y v.z float:1.0
 fielde n.x n.y n.z float:0.0
-fielde 0.x 0.y
+fielde uv0.u uv0.v
 fielde t.x b.x n.x t.y b.y n.y t.z b.z n.z
 ```
 File above will produce:
