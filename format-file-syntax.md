@@ -2,8 +2,10 @@
 
 # File structure
 Format file consists of `preamble` and `buffers`.  
-1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.  
-Each `buffer` has it's own `preamble` and `field` definitions. `Buffer preamble` must be entirely described before any of the `field` definitions. The cannot be mixed up.  
+1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.
+
+Each `buffer` has it's own `preamble` and `field` definitions. `Buffer preamble` must be entirely described before any of the `field` definitions. They cannot be mixed up.
+
 File structure is as follows: 
 ``` .format
 preamble
@@ -59,7 +61,7 @@ Available `constant value types`:
 `constants` will be written to the output file exactly as defined in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to `field counting rules` (depending on other `fields` declared as `variable types`)
 
 # Fields
-Field definition consists of a `type` indicator and `value` or `suffix`. `type` can be either a `variable type` or a `constant type` (only 4 byte constants are supported)  
+Field definition consists of a `type` indicator and `value` or `suffix`. `type` can be either a `variable type` or a `constant type` (only 4 byte `constants` are supported)  
 Available `types`:
 * `variable types`:
   * `i`, `indice` - indice
