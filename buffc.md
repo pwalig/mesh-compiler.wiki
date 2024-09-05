@@ -1,4 +1,4 @@
-# `buffc` `buffc2` `buffc4` `buffc8`
+# `buffc`, `buffc2`, `buffc4`, `buffc8`
 
 `preamble` `key-word` since `v1.0.0`
 
