@@ -8,13 +8,12 @@ Can only be defined in `main preamble`.
 
 Outputs how many buffers are defined in `.format` file.
 
-## Examples
+### Example
 
-### 1
 ```.format
 buffc
 ;
 ;
 ;
 ```
-Will produce binary file with only number 3 written as an integer on 4 bytes.
+Above will produce binary file with only number 3 written as an integer on 4 bytes.
