@@ -6,7 +6,7 @@
 
 ## Behaviour in `main preamble`.
 
-Outputs how many `fields` are in each of the buffers single `entry` in a resulting output file.
+Outputs how many `fields` are in each of the `buffers` single `entry`.
 
 ### Example
 
@@ -16,7 +16,7 @@ fieldc
 ; uv.x uv.y
 ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 12 vertices and 6 indices. `fieldc` `key-word` will produce following values: 12×3 = 36, 12×2 = 24, 6×3 = 18.
+Suppose processed mesh has 12 vertices and 6 indices. `fieldc` `key-word` will produce following values: 3, 2, 3.
 
 ## Behaviour in `buffer preamble`.
 
@@ -30,4 +30,4 @@ fieldc ; vertex.x vertex.y vertex.z
 fieldc ; uv.x uv.y
 fieldc ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 12 vertices and 6 indices. `fieldc` `key-words` will produce following values: 12×3 = 36 in 1st `buffer`, 12×2 = 24 in 2nd `buffer` and 6 in 3rd `buffer`.
+Suppose processed mesh has 12 vertices and 6 indices. `fieldc` `key-words` will produce following values: 3 in 1st `buffer`, 2 in 2nd `buffer` and 3 in 3rd `buffer`.
