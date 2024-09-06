@@ -2,7 +2,7 @@
 
 `preamble` `key-word` since `v1.0.0`
 
-`entries` in single `buffer`
+`entries` in `buffer`
 
 ## Behaviour in `main preamble`.
 
