@@ -2,6 +2,8 @@
 
 `preamble` `key-word` since `v1.0.0`
 
+size of single `field`
+
 ## Behaviour in `main preamble`.
 
 Outputs sizes (in bytes) of a each of the `fields` of each of the `buffers`. Size will be divided by 'counting base`.
