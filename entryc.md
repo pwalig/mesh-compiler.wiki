@@ -28,4 +28,4 @@ entryc ; vertex.x vertex.y vertex.z
 entryc ; normal.x normal.y normal.z
 entryc ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 6 vertices and 4 indices. `entryc` `key-word` will produce following values: 6 in first 2 `buffers` and 4 in 3rd `buffer`.
+Suppose processed mesh has 12 vertices and 6 indices. `entryc` `key-word` will produce following values: 12 in first 2 `buffers` and 6 in 3rd `buffer`.
