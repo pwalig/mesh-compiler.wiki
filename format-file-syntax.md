@@ -78,17 +78,17 @@ Available `types`:
   * `uv5` - uv set 5
   * `uv6` - uv set 6
   * `uv7` - uv set 7
-  * `vertex_color0` - vertex color 0
-  * `vertex_color1` - vertex color 1
-  * `vertex_color2` - vertex color 2
-  * `vertex_color3` - vertex color 3
-  * `vertex_color4` - vertex color 4
-  * `vertex_color5` - vertex color 5
-  * `vertex_color6` - vertex color 6
-  * `vertex_color7` - vertex color 7
+  * `vertex_color0` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color1` - vertex color 1 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color2` - vertex color 2 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color3` - vertex color 3 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color4` - vertex color 4 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color5` - vertex color 5 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color6` - vertex color 6 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color7` - vertex color 7 <sub><sup>since v1.1.0<sup/><sub/>
 * `constant value types`:
-  * `int`, `int4` - 4 byte integer
-  * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
+  * `int`, `int4` - 4 byte integer <sub><sup>since v1.1.0<sup/><sub/>
+  * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer <sub><sup>since v1.1.0<sup/><sub/>
   * `float` - 4 byte floating point
 
 Available `suffixes`:
