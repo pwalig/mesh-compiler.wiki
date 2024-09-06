@@ -16,4 +16,4 @@ buffs4_4 ; vertex.x vertex.y vertex.z
 buffs4_4 ; normal.x normal.y normal.z
 buffs4_4 ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 6 vertices and 4 indices. `entrya` `key-word` will produce value of: 6+6+4 = 16.
+Suppose processed mesh has 12 vertices and 6 indices. `entrya` `key-word` will produce value of: 12+12+6 = 30.
