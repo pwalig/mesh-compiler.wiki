@@ -115,7 +115,7 @@ Available `suffixes`:
 
 At least one of the `fields` in a `buffer` must be of a `variable type`. `Buffer` with `fields` of only `constants` will return a `buffer of only constants` error. `Buffer` must also not be empty. It ust contain at least one `field` declaration.
 
-# Buffer end specifier <sub><sup>since v1.1.0<sup/><sub/>
+# Buffer preamble end specifier <sub><sup>since v1.1.0<sup/><sub/>
 Because constants can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
 ```.format
 
