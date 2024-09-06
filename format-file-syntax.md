@@ -50,7 +50,7 @@ Available `constant value types`:
   * `int`, `int4` - 4 byte integer
   * `long`, `int8` - 8 byte integer
   * `ushort`, `unsigned_short`, `uint2`, `unsigned_int2` - 2 byte unsigned integer
-* `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
+  * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
   * `ulong`, `unsigned_long`, `uint8`, `unsigned_int8` - 8 byte unsigned integer
   * `float` - 4 byte floating point
   * `double` - 8 byte floating point
@@ -90,7 +90,6 @@ Available `types`:
   * `int`, `int4` - 4 byte integer
   * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
   * `float` - 4 byte floating point
-  * `double` - 8 byte floating point
 
 Available `suffixes`:
 * `x` - 1st component
