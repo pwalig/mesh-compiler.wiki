@@ -16,4 +16,4 @@ buffs4_4 ; vertex.x vertex.y vertex.z
 buffs4_4 ; normal.x normal.y normal.z
 buffs4_4 ; uv.u uv.v
 ```
-Above will output: first: number 3, then buffer data.
+`buffc` `key-word` will output number 3 to the output file since there are 3 `buffers` defined.
