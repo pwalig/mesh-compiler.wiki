@@ -12,8 +12,8 @@ Outputs how many buffers are defined in `.format` file.
 
 ```.format
 buffc
-;
-;
-;
+buffs4_4 ; vertex.x vertex.y vertex.z
+buffs4_4 ; normal.x normal.y normal.z
+buffs4_4 ; uv.u uv.v
 ```
-Above will produce binary file with only number 3 written as an integer on 4 bytes.
+Above will output: first: number 3, then buffer data.
