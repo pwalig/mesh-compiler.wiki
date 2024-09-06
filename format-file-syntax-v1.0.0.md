@@ -1,36 +1,46 @@
 # Format file syntax
+
 # File structure
 Format file consists of `preamble` and `buffers`.  
-1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.  
-Each `buffer` has it's own `preamble` and `field` definitions.  
+1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.
+
+Each `buffer` has it's own `preamble` and `field` definitions. `Buffer preamble` must be entirely described before any of the `field` definitions. They cannot be mixed up.
+
 File structure is as follows: 
-``` 
-preamble  
-buffer_preamble field field field  
+``` .format
+preamble
+buffer_preamble field field field
 buffer_preamble field field
 buffer_preamble field field field field
 ```
 
 # Preambles
-
-Preambles can be constructed form a set of `keywords`.  
-Each `key-word` determines one `value` that will be written to the output file in a binary form.  
-Functionality of `key-words` depends on weather they describe `buffer` preamble or main `preamble`.  
+Preambles can be constructed form a set of `key-words` and `constants`.  
+Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
+Functionality of `key-words` depends on weather they describe `buffer_preamble` or main `preamble`.  
 Available `key-words`:
-  * `buffc`
-  * `buffs`
-  * `entrya`
-  * `entryc`
-  * `entrys`
-  * `fielda`
-  * `fielde`
-  * `fieldc`
-  * `fields`
+  * [`buffc`](https://github.com/pwalig/mesh-compiler/wiki/buffc)
+  * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs)
+  * [`entrya`](https://github.com/pwalig/mesh-compiler/wiki/entrya)
+  * [`entryc`](https://github.com/pwalig/mesh-compiler/wiki/entryc)
+  * [`entrys`](https://github.com/pwalig/mesh-compiler/wiki/entrys)
+  * [`fielda`](https://github.com/pwalig/mesh-compiler/wiki/fielda)
+  * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fielde)
+  * [`fieldc`](https://github.com/pwalig/mesh-compiler/wiki/fieldc)
+  * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields)
+
+`Values` will be written to the output file in the same order as their corresponding `key-words` are written in `.format` file.
+
+For information on what `values` exactly each of the `key-words` will write to the output file visit dedicated pages.
 
 ## Size and counting base
 Additionally `key-words` might have attached `size` and `counting base` specification: eg. `buffc2` or `buffs4_4`.  
 `size` determines on how many bytes should the `value` be written. `counting base` allows to reduce the `value` - `value` will be divided by `counting base`. `counting base` is only applicable to `size values` ( the ones ending with `s` eg. `buffs` )
 
+Available `size`s and `counting base`s are: `1`, `2`, `4` and `8`.
+
+By default (if not explicitly specified) `size` and `counting base` are set to 4.  
+You cannot specify `counting base` without specifying `size`. For example `buffs_4` will return unknown statement error.
 
 # Fields
 Field definition consists of a `type` indicator and `value` or `suffix`.  
