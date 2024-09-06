@@ -16,7 +16,7 @@ fielde
 ; uv.x uv.y
 ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 12 vertices and 6 indices. `fielde` `key-word` will produce a value of: 12×3 + 12×2 + 6×3 = 78.
+Suppose processed mesh has 12 vertices and 6 indices. `fielde` `key-word` will produce a value of: 12×3 = 36, 12×2 = 24, 6×3 = 18.
 
 ## Behaviour in `buffer preamble`.
 
