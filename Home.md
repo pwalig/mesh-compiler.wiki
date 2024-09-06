@@ -9,6 +9,6 @@ mesh-compiler is a 3D file converter to a customizable binary file format.
 The idea is that you can perform all precalculations, that you would in your game when loading models, beforehand and save results into binary files to minimize reading time at the cost of filesize (or maybe at no cost depending on what file formats are you using).
 
 # Usage
-[[usage]]  
+[[running the program]]  
 [[format file syntax]]  
 [[mesh reader library]]
