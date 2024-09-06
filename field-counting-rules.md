@@ -29,14 +29,14 @@ Different `variable type` values exist in different amounts. For example mesh wi
   * `uv5` - uv set 5
   * `uv6` - uv set 6
   * `uv7` - uv set 7
-  * `vertex_color0` - vertex color 0 <sub>since v1.1.0<sub/>
-  * `vertex_color1` - vertex color 1 <sub>since v1.1.0<sub/>
-  * `vertex_color2` - vertex color 2 <sub>since v1.1.0<sub/>
-  * `vertex_color3` - vertex color 3 <sub>since v1.1.0<sub/>
-  * `vertex_color4` - vertex color 4 <sub>since v1.1.0<sub/>
-  * `vertex_color5` - vertex color 5 <sub>since v1.1.0<sub/>
-  * `vertex_color6` - vertex color 6 <sub>since v1.1.0<sub/>
-  * `vertex_color7` - vertex color 7 <sub>since v1.1.0<sub/>
+  * `vertex_color0` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color1` - vertex color 1 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color2` - vertex color 2 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color3` - vertex color 3 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color4` - vertex color 4 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color5` - vertex color 5 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color6` - vertex color 6 <sub><sup>since v1.1.0<sup/><sub/>
+  * `vertex_color7` - vertex color 7 <sub><sup>since v1.1.0<sup/><sub/>
 
 `Buffers` with `field` definitions from **per vertex** group will write to output file as many `entries` as there are vertices.
 
