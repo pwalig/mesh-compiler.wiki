@@ -42,7 +42,7 @@ Available `size`s and `counting base`s are: `1`, `2`, `4` and `8`.
 By default (if not explicitly specified) `size` and `counting base` are set to 4.  
 You cannot specify `counting base` without specifying `size`. For example `buffs_4` will return unknown statement error.
 
-# Constants
+# Constants <sub><sup>since v1.1.0<sup/><sub/>
 Constants might be declared anywhere in the `.format` file. They allow for writing arbitrary values to the output file.  
 Available `constant value types`:
   * `char` - 1 byte character
@@ -113,7 +113,7 @@ Available `suffixes`:
 
 At least one of the `fields` in a `buffer` must be of a `variable type`. `Buffer` with `fields` of only `constants` will return a `buffer of only constants` error. `Buffer` must also not be empty. It ust contain at least one `field` declaration.
 
-# Buffer end specifier
+# Buffer end specifier <sub><sup>since v1.1.0<sup/><sub/>
 Because constants can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
 ```.format
 
