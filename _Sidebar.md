@@ -15,4 +15,6 @@
   * [`fieldc`](https://github.com/pwalig/mesh-compiler/wiki/fieldc)
   * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields)
 
+[[field counting rules]]
+
 ## [[mesh reader library]]
