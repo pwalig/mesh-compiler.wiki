@@ -4,6 +4,8 @@
 
 Can only be defined in `main preamble`.
 
+`buffers` in file
+
 ## Behaviour
 
 Outputs how many buffers are defined in `.format` file.
