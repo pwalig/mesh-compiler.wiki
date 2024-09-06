@@ -79,6 +79,10 @@ Available `suffixes`:
 * `v` - 2nd component
 * `w` - 3rd component
 
+`variable type` field must be paired with a suffix (eg. `vx` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`ny`, `ng`, `n1` are equivalent - each defines 2nd or y component of normal vector).
+
+`constant value type` field must be followed by a value (eg. `u213` - constant value of 213, or `f0.125` - constant value of 0.125).
+
 
 # Examples
 ## #1
