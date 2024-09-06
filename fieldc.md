@@ -28,4 +28,4 @@ fieldc ; vertex.x vertex.y vertex.z
 fieldc ; uv.x uv.y
 fieldc ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 12 vertices and 6 indices. `fieldc` `key-words` will produce following values: 12×3 = 36 in 1st `buffer`, 12×2 = 24 in 2nd `buffer and 6 in 3rd `buffer`.
+Suppose processed mesh has 12 vertices and 6 indices. `fieldc` `key-words` will produce following values: 12×3 = 36 in 1st `buffer`, 12×2 = 24 in 2nd `buffer` and 6 in 3rd `buffer`.
