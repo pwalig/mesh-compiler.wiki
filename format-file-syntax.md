@@ -1,5 +1,7 @@
 # Format file syntax
 
+You are reading format file syntax page for  new version 1.1.0. There have been some changes. For older version 1.0.0 refer to [[format file syntax v1.0.0]]
+
 # File structure
 Format file consists of `preamble` and `buffers`.  
 1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.
