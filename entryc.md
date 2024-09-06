@@ -2,6 +2,8 @@
 
 `preamble` `key-word` since `v1.0.0`
 
+`entries` in single `buffer`
+
 ## Behaviour in `main preamble`.
 
 Outputs how many `entries` are in each of the buffers in a resulting output file.
