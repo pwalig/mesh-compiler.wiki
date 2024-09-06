@@ -4,6 +4,8 @@
 
 Can only be defined in `main preamble`.
 
+`entries` in file.
+
 ## Behaviour
 
 Outputs how many `entries` in total are in a resulting output file.
