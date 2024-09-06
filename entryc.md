@@ -10,8 +10,22 @@ Outputs how many `entries` are in each of the buffers in a resulting output file
 
 ```.format
 entryc
-buffs4_4 ; vertex.x vertex.y vertex.z
-buffs4_4 ; normal.x normal.y normal.z
-buffs4_4 ; indice.0 indice.1 indices.2
+; vertex.x vertex.y vertex.z
+; normal.x normal.y normal.z
+; indice.0 indice.1 indices.2
 ```
 Suppose processed mesh has 6 vertices and 4 indices. `entryc` `key-word` will produce following values: 6, 6, 4.
+
+## Behaviour in `buffer preamble`.
+
+Outputs how many `entries` are in the buffer in a resulting output file.
+
+### Example
+
+```.format
+
+entryc ; vertex.x vertex.y vertex.z
+entryc ; normal.x normal.y normal.z
+entryc ; indice.0 indice.1 indices.2
+```
+Suppose processed mesh has 6 vertices and 4 indices. `entryc` `key-word` will produce following values: 6 in first 2 `buffers` and 4 in 3rd `buffer`.
