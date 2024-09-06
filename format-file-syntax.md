@@ -1,6 +1,6 @@
 # Format file syntax
 
-You are reading format file syntax page for  new version 1.1.0. There have been some changes. For older version 1.0.0 refer to [[format file syntax v1.0.0]]
+You are reading format file syntax page for versions 1.1.0 and more recent. There have been some changes compared to version 1.0.0 that make this page no longer compatible with older version. For older version 1.0.0 refer to [[format file syntax v1.0.0]]
 
 # File structure
 Format file consists of `preamble` and `buffers`.  
