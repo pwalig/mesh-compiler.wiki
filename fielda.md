@@ -4,6 +4,8 @@
 
 Can only be defined in `main preamble`.
 
+`fields` in file.
+
 ## Behaviour
 
 Outputs how many `fields` in total are in a resulting output file.
