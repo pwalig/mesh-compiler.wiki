@@ -54,4 +54,4 @@ An `entry` is one repetition of all `fields` specified in one `buffer` in `.form
 
 ; vertex.x vertex.y vertex.z
 ```
-Suppose mesh has 100 vertices. The above will output 100*3=300 floating point values (4 bytes each) to the output file. File will have total size of 300*4=1200 bytes.
+Suppose mesh has 100 vertices. The above will output 100×3=300 floating point values (4 bytes each) to the output file. File will have total size of 300×4=1200 bytes.
