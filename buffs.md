@@ -11,21 +11,21 @@ Outputs sizes (in bytes) of each of the `buffers` in a resulting output file. Do
 ```.format
 buffs4_2
 ; vertex.x vertex.y vertex.z
-; normal.x normal.y normal.z
+; uv0.x uv0.y
 ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 12 vertices and 6 indices. `buffs4_2` `key-word` will produce following values: 3, 12, 6.
+Suppose processed mesh has 12 vertices and 6 indices. `buffs4_2` `key-word` will produce following values: 12×(4+4+4)÷2=72, 12×(4+4)÷2=48, 6×(4+4+4)=36.
 
 ## Behaviour in `buffer preamble`.
 
-Outputs how many `entries` are in the buffer in a resulting output file.
+Outputs size (in bytes) of the `buffers` in a resulting output file. Does not take into account `buffer preamble` - outputs only the total size of all the `fields`. Size will be divided by 'counting base`.
 
 ### Example
 
 ```.format
 
-buffs ; vertex.x vertex.y vertex.z
-buffs ; normal.x normal.y normal.z
+buffs4_2 ; vertex.x vertex.y vertex.z
+buffs4_4 ; uv0.x uv0.y
 buffs ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 12 vertices and 6 indices. `buffs` `key-word` will produce following values: 12 in first 2 `buffers` and 6 in 3rd `buffer`.
+Suppose processed mesh has 12 vertices and 6 indices. `buffs` `key-word` will produce following values: 12×(4+4+4)÷2=72 in 1st `buffer`, 12×(4+4)÷4=24 in 2nd `buffer and 6×(4+4+4)=36 in 3rd `buffer`.
