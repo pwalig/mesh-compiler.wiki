@@ -122,12 +122,12 @@ Because constants can be declared everywhere, it's not always obvious if they co
 buffs4_4 float:0.5 vertex.x
 ```
 Where does the `float:0.5` belong. In situations like these `constants` are by default assigned to `preamble` definition.  
-If you would like to incorporate such constant into `fields` definitions use `buffer end specifier`: `;`. 
+If you would like to incorporate such constant into `fields` definitions use `buffer preamble end specifier`: `;`. 
 ```.format
 
 buffs4_4 ; float:0.5 vertex.x
 ```
-In example above `float:0.5` is a `field` definition. `Buffer end specifier` must by separated by whitespace characters.
+In example above `float:0.5` is a `field` definition. `Buffer preamble end specifier` must by separated by whitespace characters.
 
 
 # Examples
