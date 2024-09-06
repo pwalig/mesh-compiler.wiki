@@ -58,7 +58,7 @@ Available `constant value types`:
 
 `constant value type` must be followed by `:` and a value (eg. `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a').
 
-`constants` will be written to the output file exactly as defined in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to `field counting rules` (depending on other `fields` declared as `variable types`)
+`constants` will be written to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) (depending on other `fields` declared as `variable types`)
 
 # Fields
 Field definition consists of a `type` indicator and `value` or `suffix`. `type` can be either a `variable type` or a `constant type` (only 4 byte `constants` are supported)  
@@ -110,7 +110,9 @@ Available `suffixes`:
 
 `variable type` `field` must be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
 
-At least one of the `fields` in a `buffer` must be of a `variable type`. `Buffer` with `fields` of only `constants` will return a `buffer of only constants` error.
+`Field` declaration will write many values to output file. How many depends on the mesh that is being processed as well as on declared `variable types`. Read [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) for more info.
+
+At least one of the `fields` in a `buffer` must be of a `variable type`. `Buffer` with `fields` of only `constants` will return a `buffer of only constants` error. `Buffer` must also not be empty. It ust contain at least one `field` declaration.
 
 # Buffer end specifier
 Because constants can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
