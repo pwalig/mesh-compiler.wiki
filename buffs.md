@@ -28,4 +28,4 @@ buffs4_2 ; vertex.x vertex.y vertex.z
 buffs4_4 ; uv0.x uv0.y
 buffs ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 12 vertices and 6 indices. `buffs` `key-word` will produce following values: 12×(4+4+4)÷2=72 in 1st `buffer`, 12×(4+4)÷4=24 in 2nd `buffer and 6×(4+4+4)=36 in 3rd `buffer`.
+Suppose processed mesh has 12 vertices and 6 indices. `buffs` `key-word` will produce following values: 12×(4+4+4)÷2=72 in 1st `buffer`, 12×(4+4)÷4=24 in 2nd `buffer` and 6×(4+4+4)=36 in 3rd `buffer`.
