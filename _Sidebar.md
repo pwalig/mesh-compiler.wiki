@@ -4,7 +4,7 @@
 
 ## [[format file syntax]]
 
-`key-words`
+`key-words`:
   * [`buffc`](https://github.com/pwalig/mesh-compiler/wiki/buffc)
   * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs)
   * [`entrya`](https://github.com/pwalig/mesh-compiler/wiki/entrya)
