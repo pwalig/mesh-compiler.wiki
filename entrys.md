@@ -2,6 +2,8 @@
 
 `preamble` `key-word` since `v1.0.0`
 
+size of single `entry`
+
 ## Behaviour in `main preamble`.
 
 Outputs sizes (in bytes) of a single `entry` of each of the `buffers` in a resulting output file. Size will be divided by 'counting base`.
