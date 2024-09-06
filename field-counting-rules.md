@@ -8,6 +8,8 @@ Different `variable type` values exist in different amounts. For example mesh wi
 
 `Fields` from different `counting groups` cannot be present in the same `buffer` definition.
 
+`Constants` do not collide with any `counting group` and can be added freely to any `buffer` definition. With only restriction that `buffer` must contain at least one `variable type` in order to determine how many times to repeat the `constant`.
+
 ## Counting groups:
 
 * **per indice:**
