@@ -2,9 +2,11 @@
 
 `preamble` `key-word` since `v1.0.0`
 
+`fields` in single `entry`
+
 ## Behaviour in `main preamble`.
 
-Outputs how many `fields` are in each of the buffers in a resulting output file.
+Outputs how many `fields` are in each of the buffers single `entry` in a resulting output file.
 
 ### Example
 
