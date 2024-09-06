@@ -2,11 +2,9 @@
 
 `preamble` `key-word` since `v1.0.0`
 
-Can only be defined in `main preamble`.
+## Behaviour in `main preamble`.
 
-## Behaviour
-
-Outputs how many `entries` are in a resulting output file.
+Outputs how many `entries` are in each of the buffers in a resulting output file.
 
 ### Example
 
@@ -16,4 +14,4 @@ buffs4_4 ; vertex.x vertex.y vertex.z
 buffs4_4 ; normal.x normal.y normal.z
 buffs4_4 ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 6 vertices and 4 indices. `entryc` `key-word` will produce value of: 6+6+4 = 16.
+Suppose processed mesh has 6 vertices and 4 indices. `entryc` `key-word` will produce following values: 6, 6, 4.
