@@ -14,7 +14,7 @@ entryc
 ; normal.x normal.y normal.z
 ; indice.0 indice.1 indices.2
 ```
-Suppose processed mesh has 6 vertices and 4 indices. `entryc` `key-word` will produce following values: 6, 6, 4.
+Suppose processed mesh has 12 vertices and 6 indices. `entryc` `key-word` will produce following values: 12, 12, 6.
 
 ## Behaviour in `buffer preamble`.
 
