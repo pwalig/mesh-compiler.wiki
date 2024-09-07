@@ -20,7 +20,7 @@ Suppose processed mesh has 12 vertices and 6 indices. `fieldc` `key-word` will p
 
 ## Behaviour in `buffer preamble`.
 
-Outputs how many `fields` are in the `buffer` in a resulting output file.
+Outputs how many `fields` are in the `buffer's` single `entry`.
 
 ### Example
 
