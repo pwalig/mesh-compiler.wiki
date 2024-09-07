@@ -54,9 +54,11 @@ Available `constant value types`:
   * `ushort`, `unsigned_short`, `uint2`, `unsigned_int2` - 2 byte unsigned integer
   * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
   * `ulong`, `unsigned_long`, `uint8`, `unsigned_int8` - 8 byte unsigned integer
-  * `float` - 4 byte floating point
+  * `f`, `float` - 4 byte floating point
   * `double` - 8 byte floating point
+  * `float8` - 8 byte floating point <sub><sup>since v1.1.1<sup/><sub/>
   * `long_double` - 8 or 16 byte (depending on compiler) floating point
+  * `float16` - 8 or 16 byte (depending on compiler) floating point <sub><sup>since v1.1.1<sup/><sub/>
 
 `constant value type` must be followed by `:` and a value (eg. `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a').
 
@@ -91,7 +93,7 @@ Available `types`:
 * `constant value types`:
   * `int`, `int4` - 4 byte integer <sub><sup>since v1.1.0<sup/><sub/>
   * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer <sub><sup>since v1.1.0<sup/><sub/>
-  * `float` - 4 byte floating point
+  * `f`, `float` - 4 byte floating point
 
 Available `suffixes`:
 * `x` - 1st component
