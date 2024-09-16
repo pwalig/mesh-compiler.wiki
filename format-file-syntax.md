@@ -4,13 +4,21 @@ You are reading format file syntax page for versions 2.0.0+. There have been som
 
 # File structure
 
-Format file consists of unit definitions.  
-Each unit consists of `name`, `preamble` and `buffers` surrounded with `begin` and `end` keywords.  
-1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.
+Format file consists of `unit` definitions.  
+Each `unit` consists of `name`, `preamble` and `buffers` surrounded with `begin` and `end` keywords.  
+``` .format
+begin name
+preamble
+buffer
+buffer
+buffer
+end
+```
+Right after `begin` `key-word`, in the same line, `name` is specified. Next line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`. `End` signifies the end of `unit` definition, it must be in a separate line right after last `buffer` definition.
 
 Each `buffer` has it's own `preamble` and `field` definitions. `Buffer preamble` must be entirely described before any of the `field` definitions. They cannot be mixed up.
 
-File structure is as follows: 
+Example format file structure is as follows: 
 ``` .format
 begin unit1
 preamble
