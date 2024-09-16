@@ -83,14 +83,14 @@ Preambles can be constructed form a set of `key-words`, `constants` and `unit na
 Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
 Functionality of `key-words` depends on weather they describe `buffer_preamble` or main `preamble`.  
 Available `key-words`:
-  * [`buffu`](https://github.com/pwalig/mesh-compiler/wiki/buffc) - buffers per unit
+  * [`buffu`](https://github.com/pwalig/mesh-compiler/wiki/buffu) - buffers per unit
   * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs) - buffer(s) size(s)
-  * [`entryu`](https://github.com/pwalig/mesh-compiler/wiki/entrya) - entries per unit
-  * [`entryb`](https://github.com/pwalig/mesh-compiler/wiki/entryc) - entries per buffer
+  * [`entryu`](https://github.com/pwalig/mesh-compiler/wiki/entryu) - entries per unit
+  * [`entryb`](https://github.com/pwalig/mesh-compiler/wiki/entryb) - entries per buffer
   * [`entrys`](https://github.com/pwalig/mesh-compiler/wiki/entrys) - entry size(s)
-  * [`fieldu`](https://github.com/pwalig/mesh-compiler/wiki/fielda) - fields per unit
-  * [`fieldb`](https://github.com/pwalig/mesh-compiler/wiki/fielde) - fields per buffer
-  * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fieldc) - fields per entry
+  * [`fieldu`](https://github.com/pwalig/mesh-compiler/wiki/fieldu) - fields per unit
+  * [`fieldb`](https://github.com/pwalig/mesh-compiler/wiki/fieldb) - fields per buffer
+  * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fielde) - fields per entry
   * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields) - field(s) sizes(s)
 
 `Values` will be written to the output file in the same order as their corresponding `key-words` are written in `.format` file.
