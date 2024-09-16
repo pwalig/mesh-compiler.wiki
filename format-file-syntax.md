@@ -189,7 +189,7 @@ Unit must be defined before it is referenced.
 
 Units can by named any way you want, but unit name, that collides with `field type` or a `key-word` causes an undefined behaviour (either `unit` will be referenced or a `value` of a `field` or `key-word` will be outputted). As for v2.0.0 .format interpreter does not warn if such scenario happens, but there are plans to changed that.
 
-one `unit` reference will write the entirety of the unit to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules).
+one `unit` reference will write the entirety of the `unit` to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once per file. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules).
 
 # Buffer preamble end specifier <sub><sup>since v1.1.0<sup/><sub/>
 
@@ -198,7 +198,7 @@ Because `constants`, and `unit` references can be declared everywhere, it's not 
 
 buffs float:0.5 vertex.x
 ```
-Where does the `float:0.5` belong. In situations like these `constants` and `unit` references are by default assigned to `preamble` definition.  
+Where does the `float:0.5` belong? In situations like these `constants` and `unit` references are by default assigned to `preamble` definition.  
 If you would like to incorporate them into `fields` definitions use `buffer preamble end specifier`: `;`. 
 ```.format
 
