@@ -30,12 +30,12 @@ Different `field values` exist in different amounts. For example mesh will usual
     * `offset_matrix`
 
 * **per animation**
-  * duration
-  * ticks per second
+  * `duration`
+  * `ticks per second`
 
   * **per animation channel**
-    * timestamp
-    * key_position
+    * `timestamp`
+    * `key_position`
 
 
 `Buffers` with `field` definitions from **per vertex** group will write to output file as many `entries` as there are vertices.
