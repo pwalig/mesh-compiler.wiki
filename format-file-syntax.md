@@ -61,7 +61,7 @@ There can be more than one `file units` in the `.format file`. Useful for defini
 Single `file unit` can produce numerous output files hence the need for pattern file naming.
 
 Pattern parameters are given in `{` `}`.  
-Possible parameters:
+Available `parameters`:
 * `{file}` - gets replaced by `[file to compile]` file name without the extension
 * `{scene}` - gets replaced by scene name defined internally inside file to compile
 * `{mesh}` - gets replaced by mesh name defined internally inside file to compile
