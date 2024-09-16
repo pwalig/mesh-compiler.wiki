@@ -1,44 +1,79 @@
-# Field counting
-
-## Introduction
+# Introduction
 
 Different `field values` exist in different amounts. For example mesh will usually have different amount of vertices and indices.
 
-`field types` can be divided into `cointing groups` and `sub counting groups` based on amount of data they will output.
+`field types` can be divided into `counting groups` based on amount of data they will output.
 
-`Fields` from different `counting groups` cannot be present in the same `unit`.  
-`Fields` from different `sub counting groups` cannot be present in the same `buffer` definition.
+# Counting groups:
+* **per scene:**
+  * **per mesh:**
 
-`Constants` do not collide with any `counting group` and can be added freely to any `buffer` definition. With only restriction that `buffer` must contain at least one `variable type` in order to determine how many times to repeat the `constant`.
+    * **per indice:**
+      * `i`, `indice` - indice
 
-## Counting groups:
-* **per mesh:**
-  * **per indice:**
-    * `i`, `indice` - indice
+    * **per vertex:**
+      * `v`, `vertex` - vertex
+      * `n`, `normal` - normal
+      * `t`, `tangent` - tangent
+      * `b`, `bitangent` - bitangent
+      * `tex_coord` - texture coordinate / uv set 0
+      * `uv0` - uv set 0
+      * `vertex_color` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
 
-  * **per vertex:**
-    * `v`, `vertex` - vertex
-    * `n`, `normal` - normal
-    * `t`, `tangent` - tangent
-    * `b`, `bitangent` - bitangent
-    * `tex_coord` - texture coordinate / uv set 0
-    * `uv0` - uv set 0
-    * `vertex_color` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
+    * **per mesh bone:**
+      * `offset_matrix`
 
-* **per skeleton:**
-  * **per bone:**
-    * `offset_matrix`
+  * **per skeleton:**
 
-* **per animation**
-  * `duration`
-  * `ticks per second`
+    * **per bone:**
+      * `offset_matrix`
 
-  * **per animation channel**
-    * `timestamp`
-    * `key_position`
+  * **per animation:**
+    * `duration`
+    * `ticks per second`
 
+    * **per animation channel**
 
-`Buffers` with `field` definitions from **per vertex** group will write to output file as many `entries` as there are vertices.
+      * **per position key frame**
+        * `position_key_timestamp`
+        * `position_key`
+
+      * **per rotation key frame**
+        * `rotation_key_timestamp`
+        * `rotation_key`
+
+      * **per scale key frame**
+        * `scale_key_timestamp`
+        * `scale_key`
+
+`Counting groups` are defined in hierarchical manner. (eg. per vertex is `child` or `sub` `counting group` of **per mesh** `counting group`, **per skeleton** is a `parent counting group` of **per bone** `counting group`) 
+
+`Fields` of different `counting groups` cannot be present in the same `buffer` definition.  
+`Fields` that have different `parent counting groups` cannot be present in the same `unit`.
+
+`Constants` do not collide with any `counting group` and can be added freely to any `buffer` definition. With only restriction that `buffer` must contain at least one `filed` that has a `counting group` in order to determine how many times to repeat the `constant`.
+
+For example: `Buffers` with `field` definitions from **per vertex** group will write to output file as many `entries` as there are vertices.
+
+## Unit counting group
+
+`Units` have implicitly assigned `counting groups` based on what `field types` and `unit references` where defined inside the `unit`.
+
+If a `field value` or `unit reference` was defined in any of the buffers' field definitions, `unit` will have assigned a `parent counting group` of that field.  
+If there is a `unit reference` in any of the preambles, `unit` will have `counting group` of the referenced unit.
+
+Example: 
+```.format
+begin mesh
+
+fieldb ; vertex
+end
+
+begin file {mesh}.mesh
+mesh
+end
+```
+In the above both `units` will be in **per mesh** `counting group`. "mesh" `unit` will be **per mesh**, because it has field of **per vertex** group defined (`parent` of **per vertex** is **per mesh**). `file unit` will be **per mesh**, because it is referencing a **per mesh** `unit` in a `preamble`.
 
 # Entries
 
