@@ -181,7 +181,7 @@ Because `constants`, and `unit` references can be declared everywhere, it's not 
 
 buffs float:0.5 vertex.x
 ```
-Where does the `float:0.5` belong. In situations like these `constants` and `unit` references` are by default assigned to `preamble` definition.  
+Where does the `float:0.5` belong. In situations like these `constants` and `unit` references are by default assigned to `preamble` definition.  
 If you would like to incorporate them into `fields` definitions use `buffer preamble end specifier`: `;`. 
 ```.format
 
