@@ -17,7 +17,7 @@
 
 [[field counting rules]]
 
-### older syntax versions
+## older syntax versions
 versions:
 *  [1.0.0](https://github.com/pwalig/mesh-compiler/wiki/format-file-syntax-v1.0.0)  
 *  [1.1.0 - 1.1.1](https://github.com/pwalig/mesh-compiler/wiki/format-file-syntax-v1.1.1)  
