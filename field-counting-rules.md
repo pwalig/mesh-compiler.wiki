@@ -62,7 +62,7 @@ For example: `Buffers` with `field` definitions from **per vertex** group will w
 If a `field value` or `unit reference` was defined in any of the buffers' field definitions, `unit` will have assigned a `parent counting group` of that field.  
 If there is a `unit reference` in any of the preambles, `unit` will have `counting group` of the referenced unit.
 
-Example: 
+### Example: 
 ```.format
 begin mesh
 
@@ -75,6 +75,23 @@ end
 ```
 In the above both `units` will be in **per mesh** `counting group`. "mesh" `unit` will be **per mesh**, because it has field of **per vertex** group defined (`parent` of **per vertex** is **per mesh**). `file unit` will be **per mesh**, because it is referencing a **per mesh** `unit` in a `preamble`.
 
+`Unit references` of different `counting groups` cannot be present in the same `buffer` or the same `preamble` definition.  
+`Unit reference` defined in preamble that has a different `counting group` than one or more `fields'` `parent counting groups` cannot be present in the same `unit`.
+
+### Examples of collisions:
+```.format
+begin mesh
+
+fieldb ; vertex
+end
+
+begin file {mesh}.mesh
+mesh
+fieldb ; mesh
+end
+```
+In the above there is a collision in `file unit`. `counting group` (**per mesh**) of mesh unit referenced in preamble collides with `parent counting group` (**per scene**) of mesh unit referenced as a `field`
+
 # Entries
 
 An `entry` is one repetition of all `fields` specified in one `buffer` in `.format` file. In the followig:
@@ -84,9 +101,9 @@ An `entry` is one repetition of all `fields` specified in one `buffer` in `.form
 ```
 `vertex.x` `vertex.y` `vertex.z` make up one `entry`.
 
-# Example
+## Example
 ```.format
 
 ; vertex.x vertex.y vertex.z
 ```
-Suppose mesh has 100 vertices. The above will output 100×3=300 floating point values (4 bytes each) to the output file. File will have total size of 300×4=1200 bytes.
+Suppose mesh has 100 vertices. The above will output 100 `entries` 3 `fields` each. Meaning the output file will have 100×3=300 floating point values (4 bytes each). File will have total size of 300×4=1200 bytes.
