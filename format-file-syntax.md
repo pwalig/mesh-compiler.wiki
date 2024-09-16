@@ -92,22 +92,25 @@ Available `type specifiers`:
 For default `type specifiers` for each `key-word` and `field` visit dedicated pages.
 
 # Constants
-Constants might be declared anywhere in the `.format` file. They allow for writing arbitrary values to the output file. As of v2.0.0 they **must** be preceded by `type specifier`, but there are plans to change that.
+Constants might be declared anywhere (either in `main preamble`, `buffer preamble` or as a `field`) in the `.format` file. They allow for writing arbitrary values to the output file. As of v2.0.0 they **must** be preceded by `type specifier`, but there are plans to change that.
 
 Examples: `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a'.
 
-`constants` will be written to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) (depending on other `fields` declared as `variable types`)
+`constants` will be written to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) (depending on other `fields` declared as `field values`)
 
 # Fields
-Field definition consists of a `field type` specifier and `suffix(es)`.  
+Field can be either a `constant`, `unit` reference or `field value`.
+In case of `field value`: `field` definition consists of a `field type` specifier and `suffix(es)`.  
 Available `field types`:
-* `i`, `indice` - indice
-* `v`, `vertex` - vertex
-* `n`, `normal` - normal
-* `t`, `tangent` - tangent
-* `b`, `bitangent` - bitangent
-* `tex_coord`, `uv` - texture coordinate / uv set
-* `vertex_color`
+*  `i`, `indice` - indice
+*  `v`, `vertex` - vertex
+*  `n`, `normal` - normal
+*  `t`, `tangent` - tangent
+*  `b`, `bitangent` - bitangent
+*  `tex_coord`, `uv` - texture coordinate / uv set
+*  `vertex_color`
+*  `bone`
+*  `mesh_bone`
 
 Available `suffixes`:
 * `x` - 1st component
@@ -137,42 +140,51 @@ If `field` type was not followed by maximum supported amount of suffixes it will
 
 For maximum amounts of suffixes supported by each of the `field types` visit their dedicated pages.
 
-`field type` might be preceded by `type specifier` (eg. `float4:vertex.x`). For default `types for each `field type` visit dedicated pages.
+`field type` might be preceded by `type specifier` (eg. `float4:vertex.x`). For default `types` for each `field type` visit dedicated pages.
 
 `Field` declaration will write many values to output file. How many depends on the mesh that is being processed as well as on declared `field types`. Read [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) for more info.
 
 There must be at least one `field` in a `buffer`. `Buffer` with only `constants` or an empty one will return a `buffer of only constants` error.
 
+# Other unit references <sub><sup>since v2.0.0<sup/><sub/>
+`helper units` mentioned before can be referenced by other units. To reference a `unit` type it's name either in `main preamble`, `buffer preamble` or as a `field` definition in other unit.
+
+Example
+```.format
+begin m
+
+fieldb vertex
+fieldb normal
+end
+
+begin extended_mesh
+
+m fieldb ; tangent bitangent
+end
+
+begin file {mesh}.out
+mesh
+end
+```
+
+I the above `unit` "m" is referenced by `unit` "extended_mesh" and `unit` "extended_mesh" is referenced by a `file unit`.
+
+Unit must be defined before it is referenced.
+
+Units can by named any way you want, but unit name, that collides with `field type` or a `key-word` causes an undefined behaviour (either `unit` will be referenced or a `value` of a `field` or `key-word` will be outputted). As for v2.0.0 .format interpreter does not warn if such scenario happens, but there are plans to changed that.
+
+one `unit` reference will write the entirety of the unit to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules).
+
 # Buffer preamble end specifier <sub><sup>since v1.1.0<sup/><sub/>
-Because constants can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
+Because `constants`, and `unit` references can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
 ```.format
 
-buffs4_4 float:0.5 vertex.x
+buffs float:0.5 vertex.x
 ```
-Where does the `float:0.5` belong. In situations like these `constants` are by default assigned to `preamble` definition.  
-If you would like to incorporate such constant into `fields` definitions use `buffer preamble end specifier`: `;`. 
+Where does the `float:0.5` belong. In situations like these `constants` and `unit` references` are by default assigned to `preamble` definition.  
+If you would like to incorporate them into `fields` definitions use `buffer preamble end specifier`: `;`. 
 ```.format
 
-buffs4_4 ; float:0.5 vertex.x
+buffs ; float:0.5 vertex.x
 ```
-In example above `float:0.5` is a `field` definition. `Buffer preamble end specifier` must by separated by whitespace characters.
-
-
-# Examples
-## #1
-``` .format
-
-fielde i.0 i.1 i.2
-fielde v.x v.y v.z float:1.0
-fielde n.x n.y n.z float:0.0
-fielde uv0.u uv0.v
-fielde t.x b.x n.x t.y b.y n.y t.z b.z n.z
-```
-File above will produce:
-* index list
-* list of vertices in homogeneous coordinates
-* list of normals in homogeneous coordinates
-* list of texture coordinates form texture set 0
-* list of inverted TBN matrices in column major storage format
-
-Before each list the amount of values to read will be appended
+In example above `float:0.5` is a `field` definition. `Buffer preamble end specifier` must by separated by white-space characters.
