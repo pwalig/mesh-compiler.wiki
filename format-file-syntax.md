@@ -74,18 +74,10 @@ Available `key-words`:
 
 For information on what `values` exactly each of the `key-words` will write to the output file visit dedicated pages.
 
-## Size and counting base
-Additionally `key-words` might have attached `size` and `counting base` specification: eg. `buffc2` or `buffs4_4`.  
-`size` determines on how many bytes should the `value` be written. `counting base` allows to reduce the `value` - `value` will be divided by `counting base`. `counting base` is only applicable to `size values` ( the ones ending with `s` eg. `buffs` )
+# Types
+Every `key-word`, `constant`, `field` might be preceded by a `type specifier` and a `:`. For example `uint8:fieldb`.
 
-Available `size`s and `counting base`s are: `1`, `2`, `4` and `8`.
-
-By default (if not explicitly specified) `size` and `counting base` are set to 4.  
-You cannot specify `counting base` without specifying `size`. For example `buffs_4` will return unknown statement error.
-
-# Constants <sub><sup>since v1.1.0<sup/><sub/>
-Constants might be declared anywhere in the `.format` file. They allow for writing arbitrary values to the output file.  
-Available `constant value types`:
+Available `type specifiers`:
   * `char` - 1 byte character
   * `short`, `int2` - 2 byte integer
   * `int`, `int4` - 4 byte integer
@@ -93,46 +85,29 @@ Available `constant value types`:
   * `ushort`, `unsigned_short`, `uint2`, `unsigned_int2` - 2 byte unsigned integer
   * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer
   * `ulong`, `unsigned_long`, `uint8`, `unsigned_int8` - 8 byte unsigned integer
-  * `f`, `float` - 4 byte floating point
-  * `double` - 8 byte floating point
-  * `float8` - 8 byte floating point <sub><sup>since v1.1.1<sup/><sub/>
-  * `long_double` - 8 or 16 byte (depending on compiler) floating point
-  * `float16` - 8 or 16 byte (depending on compiler) floating point <sub><sup>since v1.1.1<sup/><sub/>
+  * `float`, `float4` - 4 byte floating point
+  * `double`, `float8` - 8 byte floating point
+  * `long_double`, `float16` - 8 or 16 byte (depending on compiler) floating point
 
-`constant value type` must be followed by `:` and a value (eg. `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a').
+For default `type specifiers` for each `key-word` and `field` visit dedicated pages.
+
+# Constants
+Constants might be declared anywhere in the `.format` file. They allow for writing arbitrary values to the output file. As of v2.0.0 they **must** be preceded by `type specifier`, but there are plans to change that.
+
+Examples: `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a'.
 
 `constants` will be written to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) (depending on other `fields` declared as `variable types`)
 
 # Fields
-Field definition consists of a `type` indicator and `value` or `suffix`. `type` can be either a `variable type` or a `constant type` (only 4 byte `constants` are supported)  
-Available `types`:
-* `variable types`:
-  * `i`, `indice` - indice
-  * `v`, `vertex` - vertex
-  * `n`, `normal` - normal
-  * `t`, `tangent` - tangent
-  * `b`, `bitangent` - bitangent
-  * `tex_coord` - texture coordinate / uv set 0
-  * `uv0` - uv set 0
-  * `uv1` - uv set 1
-  * `uv2` - uv set 2
-  * `uv3` - uv set 3
-  * `uv4` - uv set 3
-  * `uv5` - uv set 5
-  * `uv6` - uv set 6
-  * `uv7` - uv set 7
-  * `vertex_color0` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
-  * `vertex_color1` - vertex color 1 <sub><sup>since v1.1.0<sup/><sub/>
-  * `vertex_color2` - vertex color 2 <sub><sup>since v1.1.0<sup/><sub/>
-  * `vertex_color3` - vertex color 3 <sub><sup>since v1.1.0<sup/><sub/>
-  * `vertex_color4` - vertex color 4 <sub><sup>since v1.1.0<sup/><sub/>
-  * `vertex_color5` - vertex color 5 <sub><sup>since v1.1.0<sup/><sub/>
-  * `vertex_color6` - vertex color 6 <sub><sup>since v1.1.0<sup/><sub/>
-  * `vertex_color7` - vertex color 7 <sub><sup>since v1.1.0<sup/><sub/>
-* `constant value types`:
-  * `int`, `int4` - 4 byte integer <sub><sup>since v1.1.0<sup/><sub/>
-  * `uint`, `unsigned_int`, `uint4`, `unsigned_int4` - 4 byte unsigned integer <sub><sup>since v1.1.0<sup/><sub/>
-  * `f`, `float` - 4 byte floating point
+Field definition consists of a `field type` specifier and `suffix(es)`.  
+Available `field types`:
+* `i`, `indice` - indice
+* `v`, `vertex` - vertex
+* `n`, `normal` - normal
+* `t`, `tangent` - tangent
+* `b`, `bitangent` - bitangent
+* `tex_coord`, `uv` - texture coordinate / uv set
+* `vertex_color`
 
 Available `suffixes`:
 * `x` - 1st component
@@ -142,6 +117,10 @@ Available `suffixes`:
 * `1` - 2nd component
 * `2` - 3rd component
 * `3` - 4th component
+* `4` - 5th component
+* `5` - 6th component
+* `6` - 7th component
+* `7` - 8th component
 * `r` - 1st component
 * `g` - 2nd component
 * `b` - 3rd component
@@ -150,11 +129,19 @@ Available `suffixes`:
 * `v` - 2nd component
 * `w` - 3rd component
 
-`variable type` `field` must be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
+`Field type` can be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
 
-`Field` declaration will write many values to output file. How many depends on the mesh that is being processed as well as on declared `variable types`. Read [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) for more info.
+Some `field types` allow for more than one `suffix` in such case each `suffix` must be preceded by a dot (`.`). (eg. `uv.0.x` - x component of texture coordinate set 0).
 
-At least one of the `fields` in a `buffer` must be of a `variable type`. `Buffer` with `fields` of only `constants` will return a `buffer of only constants` error. `Buffer` must also not be empty. It ust contain at least one `field` declaration.
+If `field` type was not followed by maximum supported amount of suffixes it will be repeated with every suffix. For example `v` is equivalent to `v.x v.y v.z`, and `uv` and is equivalent to `uv.0.x uv.0.y uv.0.z uv.1.x uv.1.y uv.1.z uv.2.x ...`. Suffixes will be always in order `0`, `1`, `2`...
+
+For maximum amounts of suffixes supported by each of the `field types` visit their dedicated pages.
+
+`field type` might be preceded by `type specifier` (eg. `float4:vertex.x`). For default `types for each `field type` visit dedicated pages.
+
+`Field` declaration will write many values to output file. How many depends on the mesh that is being processed as well as on declared `field types`. Read [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) for more info.
+
+There must be at least one `field` in a `buffer`. `Buffer` with only `constants` or an empty one will return a `buffer of only constants` error.
 
 # Buffer preamble end specifier <sub><sup>since v1.1.0<sup/><sub/>
 Because constants can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
