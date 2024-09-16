@@ -3,6 +3,7 @@
 ## [[running the program]]
 
 ## [[format file syntax]]
+[1.0.x](https://github.com/pwalig/mesh-compiler/wiki/format-file-syntax-v1.0.0)
 
 `key-words`:
   * [`buffc`](https://github.com/pwalig/mesh-compiler/wiki/buffc)
