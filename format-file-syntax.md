@@ -1,6 +1,6 @@
 # Format file syntax
 
-You are reading format file syntax page for versions 2.0.0+. There have been some changes compared to version 1.0.0 - 1.1.1 that make this page no longer compatible with older version. For older versions see: [[format file syntax v1.0.0]] or [[format file syntax v1.1.x]]
+You are reading format file syntax page for versions 2.0.0+. There have been some changes compared to versions 1.0.0 - 1.1.1 that make this page no longer compatible with older version. For older versions see: [[format file syntax v1.0.0]] or [[format file syntax v1.1.x]]
 
 # File structure
 
@@ -99,8 +99,10 @@ Examples: `uint:213` - constant value of 213, `float:0.125` - constant value of 
 `constants` will be written to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) (depending on other `fields` declared as `field values`)
 
 # Fields
+
 Field can be either a `constant`, `unit` reference or `field value`.
-In case of `field value`: `field` definition consists of a `field type` specifier and `suffix(es)`.  
+In case of `field value`: `field` definition consists of a `field type` specifier and `suffix(es)`.
+
 Available `field types`:
 *  `i`, `indice` - indice
 *  `v`, `vertex` - vertex
@@ -113,24 +115,14 @@ Available `field types`:
 *  `mesh_bone`
 
 Available `suffixes`:
-* `x` - 1st component
-* `y` - 2nd component
-* `z` - 3rd component
-* `0` - 1st component
-* `1` - 2nd component
-* `2` - 3rd component
-* `3` - 4th component
+* `0`, `r`, `x`, `u` - 1st component
+* `1`, `g`, `y`, `v` - 2nd component
+* `2`, `b`, `z`, `w` - 3rd component
+* `3`, `a` - 4th component
 * `4` - 5th component
 * `5` - 6th component
 * `6` - 7th component
 * `7` - 8th component
-* `r` - 1st component
-* `g` - 2nd component
-* `b` - 3rd component
-* `a` - 4th component
-* `u` - 1st component
-* `v` - 2nd component
-* `w` - 3rd component
 
 `Field type` can be followed by a dot (`.`) and paired with a suffix (eg. `v.x` - x component of a vertex position). `Suffixes` don't have types you can pair any `suffix` with any `variable type` (`n.y`, `n.g`, `n.1` are equivalent - each defines 2nd or y component of normal vector).
 
@@ -146,7 +138,8 @@ For maximum amounts of suffixes supported by each of the `field types` visit the
 
 There must be at least one `field` in a `buffer`. `Buffer` with only `constants` or an empty one will return a `buffer of only constants` error.
 
-# Other unit references <sub><sup>since v2.0.0<sup/><sub/>
+# Unit references <sub><sup>since v2.0.0<sup/><sub/>
+
 `helper units` mentioned before can be referenced by other units. To reference a `unit` type it's name either in `main preamble`, `buffer preamble` or as a `field` definition in other unit.
 
 Example
@@ -176,6 +169,7 @@ Units can by named any way you want, but unit name, that collides with `field ty
 one `unit` reference will write the entirety of the unit to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules).
 
 # Buffer preamble end specifier <sub><sup>since v1.1.0<sup/><sub/>
+
 Because `constants`, and `unit` references can be declared everywhere, it's not always obvious if they count as defined in `preamble` or as a `field`. For example consider the following:  
 ```.format
 
