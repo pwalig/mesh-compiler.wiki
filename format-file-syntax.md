@@ -3,17 +3,28 @@
 You are reading format file syntax page for versions 2.0.0+. There have been some changes compared to version 1.0.0 - 1.1.1 that make this page no longer compatible with older version. For older versions see: [[format file syntax v1.0.0]] or [[format file syntax v1.1.x]]
 
 # File structure
-Format file consists of `preamble` and `buffers`.  
+
+Format file consists of unit definitions.  
+Each unit consists of `name`, `preamble` and `buffers` surrounded with `begin` and `end` keywords.  
 1st line always describes the `preamble` rest describe `buffers` 1 line - 1 `buffer`.
 
 Each `buffer` has it's own `preamble` and `field` definitions. `Buffer preamble` must be entirely described before any of the `field` definitions. They cannot be mixed up.
 
 File structure is as follows: 
 ``` .format
+begin unit1
 preamble
 buffer_preamble field field field
 buffer_preamble field field
 buffer_preamble field field field field
+end
+
+begin unit2
+preamble
+buffer_preamble field 
+buffer_preamble field field field
+buffer_preamble field field field
+end
 ```
 
 # Preambles
