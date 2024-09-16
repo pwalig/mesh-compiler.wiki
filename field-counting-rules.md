@@ -75,6 +75,8 @@ end
 ```
 In the above both `units` will be in **per mesh** `counting group`. "mesh" `unit` will be **per mesh**, because it has field of **per vertex** group defined (`parent` of **per vertex** is **per mesh**). `file unit` will be **per mesh**, because it is referencing a **per mesh** `unit` in a `preamble`.
 
+Ultimately `file unit's` `counting group` will dictate how many output files will it produce. (eg. if `counting group` is of **per mesh** there will be as many files as there are meshes in processed input file.
+
 `Unit references` of different `counting groups` cannot be present in the same `buffer` or the same `preamble` definition.  
 `Unit reference` defined in preamble that has a different `counting group` than one or more `fields'` `parent counting groups` cannot be present in the same `unit`.
 
