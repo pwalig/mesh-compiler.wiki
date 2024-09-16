@@ -27,6 +27,24 @@ buffer_preamble field field field
 end
 ```
 
+## File units and helper units
+
+There are two types of units:
+*  `file units`
+*  `helper units`
+
+`File units` determine the output file. `File units` must be named `file` and require output file name specification after `file` keyword.
+
+Example `file unit` structure is as follows:
+``` .format
+begin file file_name.out
+preamble
+buffer_preamble field field field
+buffer_preamble field field
+buffer_preamble field field field field
+end
+```
+
 # Preambles
 Preambles can be constructed form a set of `key-words` and `constants`.  
 Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
