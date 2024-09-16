@@ -151,7 +151,7 @@ There must be at least one `field` in a `buffer`. `Buffer` with only `constants`
 
 Example
 ```.format
-begin m
+begin mesh
 
 fieldb vertex
 fieldb normal
@@ -159,15 +159,15 @@ end
 
 begin extended_mesh
 
-m fieldb ; tangent bitangent
+mesh fieldb ; tangent bitangent
 end
 
 begin file {mesh}.out
-mesh
+extended_mesh
 end
 ```
 
-I the above `unit` "m" is referenced by `unit` "extended_mesh" and `unit` "extended_mesh" is referenced by a `file unit`.
+I the above `unit` "mesh" is referenced by `unit` "extended_mesh" and `unit` "extended_mesh" is referenced by a `file unit`.
 
 Unit must be defined before it is referenced.
 
