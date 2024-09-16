@@ -86,7 +86,7 @@ Available `suffixes`:
 
 `constant value type` field must be followed by a value (eg. `u213` - constant value of 213, or `f0.125` - constant value of 0.125).
 
-`Field` declaration will write many values to output file. How many depends on the mesh that is being processed as well as on declared `variable types`. Read [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules) for more info.
+`Field` declaration will write many values to output file. How many depends on the mesh that is being processed as well as on declared `variable types`. Read [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules-v1) for more info.
 
 # Examples
 ## #1
