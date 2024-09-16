@@ -55,6 +55,30 @@ buffer_preamble field field field field
 end
 ```
 
+There can be more than one `file units` in the `.format file`. Useful for defining multiple differently structured output files.
+
+## Pattern file naming
+Single `file unit` can produce numerous output files hence the need for pattern file naming.
+
+Pattern parameters are given in `{` `}`.  
+Possible parameters:
+* `{file}` - gets replaced by `[file to compile]` file name without the extension
+* `{scene}` - gets replaced by scene name defined internally inside file to compile
+* `{mesh}` - gets replaced by mesh name defined internally inside file to compile
+* `{skeleton}` - gets replaced by skeleton name defined internally inside file to compile
+* `{animation}` - gets replaced by animation name defined internally inside file to compile
+* `{channel}` - gets replaced by bone name, defined internally inside file to compile, that is affected by this animation channel defined internally inside file to compile
+
+Besides that `file units` can be named normally.
+
+### Examples:  
+* `{scene}_{mesh}.mesh`
+* `projekt-{mesh}.mesh`
+* `{file}.mesh`
+
+Using `{mesh}` in file name is highly advised unless you are sure that file contains only one mesh.
+
+
 # Preambles
 Preambles can be constructed form a set of `key-words`, `constants` and `unit names`.  
 Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
