@@ -34,19 +34,19 @@ Different `field values` exist in different amounts. For example mesh will usual
 
     * **per animation channel**
 
-      * **per position key frame**
+      * **per position key frame:**
         * `position_key_timestamp`
         * `position_key`
 
-      * **per rotation key frame**
+      * **per rotation key frame:**
         * `rotation_key_timestamp`
         * `rotation_key`
 
-      * **per scale key frame**
+      * **per scale key frame:**
         * `scale_key_timestamp`
         * `scale_key`
 
-`Counting groups` are defined in hierarchical manner. (eg. per vertex is `child` or `sub` `counting group` of **per mesh** `counting group`, **per skeleton** is a `parent counting group` of **per bone** `counting group`) 
+`Counting groups` are defined in hierarchical manner. (eg. **per vertex** is `child` or `sub` `counting group` of **per mesh** `counting group`, **per skeleton** is a `parent counting group` of **per bone** `counting group`) 
 
 `Fields` of different `counting groups` cannot be present in the same `buffer` definition.  
 `Fields` that have different `parent counting groups` cannot be present in the same `unit`.
