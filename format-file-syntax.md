@@ -41,7 +41,9 @@ There are two types of units:
 *  `file units`
 *  `helper units`
 
-`File units` determine the output file. `File units` must be named `file` and require output file name specification after `file` keyword.
+`Helper units` are exactly as described in previous paragraph. They can be referenced by other `helper` and `file units` multiple times, allowing to avoid repeating definitions in .format file.
+
+`File units` determine the structure of the output file(s). `File units` must be named `file` and require output file name specification after the name ("`file`").
 
 Example `file unit` structure is as follows:
 ``` .format
@@ -54,19 +56,19 @@ end
 ```
 
 # Preambles
-Preambles can be constructed form a set of `key-words` and `constants`.  
+Preambles can be constructed form a set of `key-words`, `constants` and `unit names`.  
 Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
 Functionality of `key-words` depends on weather they describe `buffer_preamble` or main `preamble`.  
 Available `key-words`:
-  * [`buffc`](https://github.com/pwalig/mesh-compiler/wiki/buffc)
-  * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs)
-  * [`entrya`](https://github.com/pwalig/mesh-compiler/wiki/entrya)
-  * [`entryc`](https://github.com/pwalig/mesh-compiler/wiki/entryc)
-  * [`entrys`](https://github.com/pwalig/mesh-compiler/wiki/entrys)
-  * [`fielda`](https://github.com/pwalig/mesh-compiler/wiki/fielda)
-  * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fielde)
-  * [`fieldc`](https://github.com/pwalig/mesh-compiler/wiki/fieldc)
-  * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields)
+  * [`buffu`](https://github.com/pwalig/mesh-compiler/wiki/buffc) - buffers per unit
+  * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs) - buffer(s) size(s)
+  * [`entryu`](https://github.com/pwalig/mesh-compiler/wiki/entrya) - entries per unit
+  * [`entryb`](https://github.com/pwalig/mesh-compiler/wiki/entryc) - entries per buffer
+  * [`entrys`](https://github.com/pwalig/mesh-compiler/wiki/entrys) - entry size(s)
+  * [`fieldu`](https://github.com/pwalig/mesh-compiler/wiki/fielda) - fields per unit
+  * [`fieldb`](https://github.com/pwalig/mesh-compiler/wiki/fielde) - fields per buffer
+  * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fieldc) - fields per entry
+  * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields) - field(s) sizes(s)
 
 `Values` will be written to the output file in the same order as their corresponding `key-words` are written in `.format` file.
 
