@@ -4,7 +4,20 @@
 
 ## [[format file syntax]]
 
-### older versions
+`key-words`:
+  * [`buffu`](https://github.com/pwalig/mesh-compiler/wiki/buffu)
+  * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs)
+  * [`entryu`](https://github.com/pwalig/mesh-compiler/wiki/entryu)
+  * [`entryb`](https://github.com/pwalig/mesh-compiler/wiki/entryb)
+  * [`entrys`](https://github.com/pwalig/mesh-compiler/wiki/entrys)
+  * [`fieldu`](https://github.com/pwalig/mesh-compiler/wiki/fieldu)
+  * [`fieldb`](https://github.com/pwalig/mesh-compiler/wiki/fieldb)
+  * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fielde)
+  * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields)
+
+[[field counting rules]]
+
+### older syntax versions
 versions:
 *  [1.0.0](https://github.com/pwalig/mesh-compiler/wiki/format-file-syntax-v1.0.0)  
 *  [1.1.0 - 1.1.1](https://github.com/pwalig/mesh-compiler/wiki/format-file-syntax-v1.1.1)  
@@ -20,6 +33,6 @@ versions:
   * [`fieldc`](https://github.com/pwalig/mesh-compiler/wiki/fieldc)
   * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields)
 
-[[field counting rules]]
+[[field counting rules v1]]
 
 ## [[mesh reader library]]
