@@ -127,15 +127,20 @@ Field can be either a `constant`, `unit` reference or `field value`.
 In case of `field value`: `field` definition consists of a `field type` specifier and `suffix(es)`.
 
 Available `field types`:
-*  `i`, `indice` - indice
-*  `v`, `vertex` - vertex
-*  `n`, `normal` - normal
-*  `t`, `tangent` - tangent
-*  `b`, `bitangent` - bitangent
-*  `tex_coord`, `uv` - texture coordinate / uv set
-*  `vertex_color`
-*  `bone`
-*  `mesh_bone`
+* `i`, `indice` - indice
+* `v`, `vertex` - vertex
+* `n`, `normal` - normal
+* `t`, `tangent` - tangent
+* `b`, `bitangent` - bitangent
+* `tex_coord`, `uv` - texture coordinate / uv set
+* `vertex_color`
+* `off_matr`, `off_matrix`, offset_matr`, `offset_matrix` - bone offset matrix
+* `position_key`
+* `rotation_key`
+* `scale_key`
+* `position_time`, `position_timestamp`, `position_key_times`, `position_key_timestamp`
+* `rotation_time`, `rotation_timestamp`, `rotation_key_times`, `rotation_key_timestamp`
+* `scale_time`, `scale_timestamp`, `scale_key_times`, `scale_key_timestamp`
 
 Available `suffixes`:
 * `0`, `r`, `x`, `u` - 1st component
