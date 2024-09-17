@@ -17,8 +17,11 @@
 
 [[field counting rules]]
 
-## older syntax versions
-versions:
+## [[mesh reader library]]
+
+## older wikis
+### [[running the program v1]]
+### format file syntax
 *  [1.0.0](https://github.com/pwalig/mesh-compiler/wiki/format-file-syntax-v1.0.0)  
 *  [1.1.0 - 1.1.1](https://github.com/pwalig/mesh-compiler/wiki/format-file-syntax-v1.1.x)  
 
@@ -34,5 +37,3 @@ versions:
   * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields-v1)
 
 [[field counting rules v1]]
-
-## [[mesh reader library]]
