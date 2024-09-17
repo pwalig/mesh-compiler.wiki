@@ -141,6 +141,8 @@ Available `field types`:
 * `position_time`, `position_timestamp`, `position_key_times`, `position_key_timestamp` - position animation channel key-frame timestamp
 * `rotation_time`, `rotation_timestamp`, `rotation_key_times`, `rotation_key_timestamp` - rotation animation channel key-frame timestamp
 * `scale_time`, `scale_timestamp`, `scale_key_times`, `scale_key_timestamp` - scaling animation channel key-frame timestamp
+* `duration` - duration of the animation
+* `ticks_per_second` - ticks per second of the animation
 
 Available `suffixes`:
 * `0`, `r`, `x`, `u` - 1st component
