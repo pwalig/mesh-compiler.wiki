@@ -1,6 +1,6 @@
 # `entryb`
 
-`preamble` `key-word` since `v1.0.0`
+`preamble` `key-word` since `v2.0.0`
 
 `entries` in `buffer`
 
