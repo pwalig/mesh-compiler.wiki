@@ -20,7 +20,7 @@ Different `field values` exist in different amounts. For example mesh will usual
       * `uv0` - uv set 0
       * `vertex_color` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
 
-      * **per bone influence** <sub><sup>since v2.1.0<sup/><sub/>
+      * **per bone influence:**
         * `bone_id` <sub><sup>since v2.1.0<sup/><sub/>
         * `bone_weight` <sub><sup>since v2.1.0<sup/><sub/>
 
@@ -36,7 +36,7 @@ Different `field values` exist in different amounts. For example mesh will usual
     * `duration` <sub><sup>since v2.0.0<sup/><sub/>
     * `ticks per second` <sub><sup>since v2.0.0<sup/><sub/>
 
-    * **per animation channel**
+    * **per animation channel:**
 
       * **per position key frame:**
         * `position_key_timestamp` <sub><sup>since v2.0.0<sup/><sub/>
