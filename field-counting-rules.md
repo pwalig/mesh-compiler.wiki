@@ -20,6 +20,10 @@ Different `field values` exist in different amounts. For example mesh will usual
       * `uv0` - uv set 0
       * `vertex_color` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
 
+      * **per bone influence** <sub><sup>since v2.1.0<sup/><sub/>
+        * `bone_id` <sub><sup>since v2.1.0<sup/><sub/>
+        * `bone_weight` <sub><sup>since v2.1.0<sup/><sub/>
+
     * **per mesh bone:**
       * `offset_matrix` <sub><sup>since v2.0.0<sup/><sub/>
 
