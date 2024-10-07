@@ -21,30 +21,30 @@ Different `field values` exist in different amounts. For example mesh will usual
       * `vertex_color` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
 
     * **per mesh bone:**
-      * `offset_matrix`
+      * `offset_matrix` <sub><sup>since v2.0.0<sup/><sub/>
 
   * **per skeleton:**
 
     * **per bone:**
-      * `offset_matrix`
+      * `offset_matrix` <sub><sup>since v2.0.0<sup/><sub/>
 
   * **per animation:**
-    * `duration`
-    * `ticks per second`
+    * `duration` <sub><sup>since v2.0.0<sup/><sub/>
+    * `ticks per second` <sub><sup>since v2.0.0<sup/><sub/>
 
     * **per animation channel**
 
       * **per position key frame:**
-        * `position_key_timestamp`
-        * `position_key`
+        * `position_key_timestamp` <sub><sup>since v2.0.0<sup/><sub/>
+        * `position_key` <sub><sup>since v2.0.0<sup/><sub/>
 
       * **per rotation key frame:**
-        * `rotation_key_timestamp`
-        * `rotation_key`
+        * `rotation_key_timestamp` <sub><sup>since v2.0.0<sup/><sub/>
+        * `rotation_key` <sub><sup>since v2.0.0<sup/><sub/>
 
       * **per scale key frame:**
-        * `scale_key_timestamp`
-        * `scale_key`
+        * `scale_key_timestamp` <sub><sup>since v2.0.0<sup/><sub/>
+        * `scale_key` <sub><sup>since v2.0.0<sup/><sub/>
 
 `Counting groups` are defined in hierarchical manner. (eg. **per vertex** is `child` or `sub` `counting group` of **per mesh** `counting group`, **per skeleton** is a `parent counting group` of **per bone** `counting group`) 
 
