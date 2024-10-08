@@ -143,6 +143,8 @@ Available `field types`:
 * `scale_time`, `scale_timestamp`, `scale_key_times`, `scale_key_timestamp` - scaling animation channel key-frame timestamp
 * `duration` - duration of the animation
 * `ticks_per_second` - ticks per second of the animation
+* `bone_id` - identifier of a bone that has an influence over the vertex <sub><sup>since v2.1.0<sup/><sub/>
+* `bone_weight` - weight of an influence of the bone over the vertex <sub><sup>since v2.1.0<sup/><sub/>
 
 Available `suffixes`:
 * `0`, `r`, `x`, `u` - 1st component
