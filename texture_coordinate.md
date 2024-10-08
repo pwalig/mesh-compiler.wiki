@@ -1,6 +1,4 @@
-# `uv`, `tc`, `tex_coord`, `texture_coordinate`
-
-## info
+## `uv`, `tc`, `tex_coord`, `texture_coordinate`
 
 ```.json
 {
