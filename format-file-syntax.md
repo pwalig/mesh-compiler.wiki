@@ -127,24 +127,29 @@ Field can be either a `constant`, `unit` reference or `field value`.
 In case of `field value`: `field` definition consists of a `field type` specifier and `suffix(es)`.
 
 Available `field types`:
-* `i`, `indice` - indice
-* `v`, `vertex` - vertex
-* `n`, `normal` - normal
-* `t`, `tangent` - tangent
-* `b`, `bitangent` - bitangent
-* `tex_coord`, `uv` - texture coordinate / uv set
-* `vertex_color` - vertex color
-* `off_matr`, `off_matrix`, `offset_matr`, `offset_matrix` - bone offset matrix
-* `position_key` - position animation channel key-frame value
-* `rotation_key` - rotation animation channel key-frame value
-* `scale_key` - scaling animation channel key-frame value
-* `position_time`, `position_timestamp`, `position_key_times`, `position_key_timestamp` - position animation channel key-frame timestamp
-* `rotation_time`, `rotation_timestamp`, `rotation_key_times`, `rotation_key_timestamp` - rotation animation channel key-frame timestamp
-* `scale_time`, `scale_timestamp`, `scale_key_times`, `scale_key_timestamp` - scaling animation channel key-frame timestamp
-* `duration` - duration of the animation
-* `ticks_per_second` - ticks per second of the animation
-* `bone_id` - identifier of a bone that has an influence over the vertex <sub><sup>since v2.1.0<sup/><sub/>
-* `bone_weight` - weight of an influence of the bone over the vertex <sub><sup>since v2.1.0<sup/><sub/>
+* [`i`](https://github.com/pwalig/mesh-compiler/wiki/indice), [`indice`](https://github.com/pwalig/mesh-compiler/wiki/indice) - indice
+* [`v`](https://github.com/pwalig/mesh-compiler/wiki/vertex), [`vertex`](https://github.com/pwalig/mesh-compiler/wiki/vertex) - vertex
+* [`n`](https://github.com/pwalig/mesh-compiler/wiki/normal), [`normal`](https://github.com/pwalig/mesh-compiler/wiki/normal) - normal
+* [`t`](https://github.com/pwalig/mesh-compiler/wiki/tangent), [`tangent`](https://github.com/pwalig/mesh-compiler/wiki/tangent) - tangent
+* [`b`](https://github.com/pwalig/mesh-compiler/wiki/bitangent), [`bitangent`](https://github.com/pwalig/mesh-compiler/wiki/bitangent) - bitangent
+* [`uv`](https://github.com/pwalig/mesh-compiler/wiki/texture_coordinate), [`tc`](https://github.com/pwalig/mesh-compiler/wiki/texture_coordinate), [`tex_coord`](https://github.com/pwalig/mesh-compiler/wiki/texture_coordinate), [`texture_coordinate`](https://github.com/pwalig/mesh-compiler/wiki/texture_coordinate) - texture coordinate / uv set
+* [`vertex_color`](https://github.com/pwalig/mesh-compiler/wiki/vertex_color) - vertex color
+* [`bone_id`](https://github.com/pwalig/mesh-compiler/wiki/bone_id) - identifier of a bone that has an influence over the vertex <sub><sup>since v2.1.0<sup/><sub/>
+* [`bone_weight`](https://github.com/pwalig/mesh-compiler/wiki/bone_weight) - weight of an influence of the bone over the vertex <sub><sup>since v2.1.0<sup/><sub/>
+* [`off_matr`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`off_matrix`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`offset_matr`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`offset_matrix`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix) - bone offset matrix <sub><sup>since v2.0.0<sup/><sub/>
+
+* [`position_key`](https://github.com/pwalig/mesh-compiler/wiki/position_key) - position animation channel key-frame value <sub><sup>since v2.0.0<sup/><sub/>
+* [`rotation_key`](https://github.com/pwalig/mesh-compiler/wiki/rotation_key) - rotation animation channel key-frame value <sub><sup>since v2.0.0<sup/><sub/>
+* [`scale_key`](https://github.com/pwalig/mesh-compiler/wiki/scale_key) - scaling animation channel key-frame value <sub><sup>since v2.0.0<sup/><sub/>
+
+* [`position_time`](https://github.com/pwalig/mesh-compiler/wiki/position_timestamp), [`position_timestamp`](https://github.com/pwalig/mesh-compiler/wiki/position_timestamp), [`position_key_time`](https://github.com/pwalig/mesh-compiler/wiki/position_timestamp), [`position_key_timestamp`](https://github.com/pwalig/mesh-compiler/wiki/position_timestamp) - position animation channel key-frame timestamp <sub><sup>since v2.0.0<sup/><sub/>
+
+* [`rotation_time`](https://github.com/pwalig/mesh-compiler/wiki/rotation_timestamp), [`rotation_timestamp`](https://github.com/pwalig/mesh-compiler/wiki/rotation_timestamp), [`rotation_key_time`](https://github.com/pwalig/mesh-compiler/wiki/rotation_timestamp), [`rotation_key_timestamp`](https://github.com/pwalig/mesh-compiler/wiki/rotation_timestamp) - rotation animation channel key-frame timestamp <sub><sup>since v2.0.0<sup/><sub/>
+
+* [`scale_time`](https://github.com/pwalig/mesh-compiler/wiki/scale_timestamp), [`scale_timestamp`](https://github.com/pwalig/mesh-compiler/wiki/scale_timestamp), [`scale_key_time`](https://github.com/pwalig/mesh-compiler/wiki/scale_timestamp), [`scale_key_timestamp`](https://github.com/pwalig/mesh-compiler/wiki/scale_timestamp) - scaling animation channel key-frame timestamp <sub><sup>since v2.0.0<sup/><sub/>
+
+* [`duration`](https://github.com/pwalig/mesh-compiler/wiki/duration) - duration of the animation <sub><sup>since v2.0.0<sup/><sub/>
+* [`ticks_per_second`](https://github.com/pwalig/mesh-compiler/wiki/ticks_per_second) - ticks per second of the animation <sub><sup>since v2.0.0<sup/><sub/>
 
 Available `suffixes`:
 * `0`, `r`, `x`, `u` - 1st component
