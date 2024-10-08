@@ -4,7 +4,7 @@
 
 ## [[format file syntax]]
 
-`key-words`:
+### `preamble key-words`:
   * [`buffu`](https://github.com/pwalig/mesh-compiler/wiki/buffu)
   * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs)
   * [`entryu`](https://github.com/pwalig/mesh-compiler/wiki/entryu)
@@ -15,6 +15,7 @@
   * [`fielde`](https://github.com/pwalig/mesh-compiler/wiki/fielde)
   * [`fields`](https://github.com/pwalig/mesh-compiler/wiki/fields)
 
+### `output value key-words:`
   * [`i`](https://github.com/pwalig/mesh-compiler/wiki/indice), [`indice`](https://github.com/pwalig/mesh-compiler/wiki/indice)
   * [`v`](https://github.com/pwalig/mesh-compiler/wiki/vertex), [`vertex`](https://github.com/pwalig/mesh-compiler/wiki/vertex)
   * [`n`](https://github.com/pwalig/mesh-compiler/wiki/normal), [`normal`](https://github.com/pwalig/mesh-compiler/wiki/normal)
