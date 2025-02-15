@@ -129,7 +129,7 @@ Available `type specifiers`:
 For default `type specifiers` for each `key-word` and `field` visit dedicated pages.
 
 # Constants
-Constants might be declared anywhere (either in `main preamble`, `buffer preamble` or as a `field`) in the `.format` file. They allow for writing arbitrary values to the output file. As of v2.0.0 they **must** be preceded by `type specifier`, but there are plans to change that.
+Constants might be declared anywhere (either in `main preamble`, `buffer preamble` or as a `field`) in the `.format` file. They allow for writing arbitrary values to the output file. As of v2.0.0 they **must** be preceded by `type specifier`, but there are [plans to change that](https://github.com/pwalig/mesh-compiler/issues/34).
 
 Examples: `uint:213` - constant value of 213, `float:0.125` - constant value of 0.125, or `char:a` - character 'a'.
 
