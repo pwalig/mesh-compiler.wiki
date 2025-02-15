@@ -8,8 +8,8 @@ Different `field values` exist in different amounts. For example mesh will usual
 * **per scene:**
   * **per mesh:**
 
-    * **per indice:**
-      * `i`, `indice` - indice
+    * **per indice:** (per face)
+      * `i`, `indice` - indice (index of the vertex in face)
 
     * **per vertex:**
       * `v`, `vertex` - vertex
