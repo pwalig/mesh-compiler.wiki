@@ -28,6 +28,7 @@
   * [`bone_id`](https://github.com/pwalig/mesh-compiler/wiki/bone_id) <sub><sup>since v2.1.0<sup/><sub/>
   * [`bone_weight`](https://github.com/pwalig/mesh-compiler/wiki/bone_weight) <sub><sup>since v2.1.0<sup/><sub/>
   * [`off_matr`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`off_matrix`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`offset_matr`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`offset_matrix`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix) <sub><sup>since v2.0.0<sup/><sub/>
+  * [`m_off_matr`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix), [`m_off_matrix`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix), [`m_offset_matr`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix), [`m_offset_matrix`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix) <sub><sup>since v2.2.0<sup/><sub/>
 
   * [`position_key`](https://github.com/pwalig/mesh-compiler/wiki/position_key) <sub><sup>since v2.0.0<sup/><sub/>
   * [`rotation_key`](https://github.com/pwalig/mesh-compiler/wiki/rotation_key) <sub><sup>since v2.0.0<sup/><sub/>
