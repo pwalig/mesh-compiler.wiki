@@ -4,6 +4,8 @@
 
 ## [[format file syntax]]
 
+## [[JSON format structure]] <sub><sup>since v2.2.0<sup/><sub/>
+
 ### `preamble key-words`:
   * [`buffu`](https://github.com/pwalig/mesh-compiler/wiki/buffu)
   * [`buffs`](https://github.com/pwalig/mesh-compiler/wiki/buffs)
