@@ -1,6 +1,6 @@
 # Introduction
 
-Different `field values` exist in different amounts. For example mesh will usually have different amount of vertices and indices.
+Different `field values` exist in different amounts. For example mesh will usually have different amount of vertices and faces.
 
 `field types` can be divided into `counting groups` based on amount of data they will output.
 
