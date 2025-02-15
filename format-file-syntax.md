@@ -78,6 +78,19 @@ Just use one or more of the `pattern file naming parameters` in `output file nam
 
 Using `pattern file naming parameters` is highly advised unless you are sure that input file contains only one mesh / skeleton / animation or whatever else you are trying to extract the from input file.
 
+## Human readable output <sub><sup>since v2.2.0<sup/><sub/>
+
+You can specify weather output file should be plain test or binary with following `key-words`:
+* `plainText`, `plain_text`, `plain-text` - outputs plain text file
+* `binary` - outputs binary file (default)
+
+Put the `key-word` right after output file name.
+
+If unspecified binary option will be selected.
+
+### Examples
+`begin file out.mesh plainText`
+
 # Preambles
 Preambles can be constructed form a set of `key-words`, `constants` and `unit names`.  
 Each `key-word` determines one (or more) `value` that will be written to the output file in a binary form.  
