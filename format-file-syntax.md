@@ -215,7 +215,7 @@ I the above `unit` "mesh" is referenced by `unit` "extended_mesh" and `unit` "ex
 
 Unit must be defined before it is referenced.
 
-Units can by named any way you want, but unit name, that collides with `field type` or a `key-word` causes an undefined behaviour (either `unit` will be referenced or a `value` of a `field` or `key-word` will be outputted). As for v2.0.0 .format interpreter does not warn if such scenario happens, but there are plans to changed that.
+In version 2.0.0 units can by named any way you want, but unit name, that collides with `field type` or a `key-word` causes an undefined behaviour (either `unit` will be referenced or a `value` of a `field` or `key-word` will be outputted). Since v2.1.0 .format interpreter throws error if such scenario happens.
 
 one `unit` reference will write the entirety of the `unit` to the output file exactly as defined and in same order as defined. If defined in `preamble` they will be written only once per file. If defined as `field` they will be repeated according to [`field counting rules`](https://github.com/pwalig/mesh-compiler/wiki/field-counting-rules).
 
