@@ -1,4 +1,4 @@
-Apart from `.format files` you can specify output file format with JSON files
+Since version `2.2.0`, apart from `.format files` you can specify output file format with JSON files
 
 This article only outlines the structure of JSON files and does not explain how do they translate to compilation format. It is advised that you read [[format file syntax]] page first. JSON members are named exactly as `key-words` in `.format file`.
 
