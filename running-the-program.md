@@ -21,7 +21,7 @@ for example:
 `> <file to compile> <path to .format file>`  
 
 or with flags:  
-`> <file to compile> -d -f <output file name>`  
+`> <file to compile> -d -f <format file>`  
 
 `> q` - closes application
 
