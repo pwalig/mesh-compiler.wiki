@@ -6,6 +6,6 @@
     "suffixes amount": 2,
     "max suffix values": { 4, 4 },
     "counting group": "per bone",
-    "available since": "v2.0.0"
+    "available since": "v2.2.0"
 }
 ```
