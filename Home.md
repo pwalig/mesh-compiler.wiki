@@ -11,5 +11,5 @@ The idea is that you can perform all precalculations, that you would in your gam
 # Usage
 [[running the program]]  
 [[format file syntax]]  
-[[JSON format structure]]<sub><sup>since v2.2.0<sup/><sub/>  
+[[JSON format structure]] <sub><sup>since v2.2.0<sup/><sub/>  
 [[mesh reader library]]
