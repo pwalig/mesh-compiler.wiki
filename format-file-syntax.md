@@ -89,7 +89,8 @@ Put the `key-word` right after output file name.
 If unspecified binary option will be selected.
 
 ### Examples
-`begin file out.mesh plainText`
+* `begin file out.mesh plainText`
+* `begin file {animation}.anim binary`
 
 # Preambles
 Preambles can be constructed form a set of `key-words`, `constants` and `unit names`.  
