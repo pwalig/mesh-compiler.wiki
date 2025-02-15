@@ -22,7 +22,7 @@ Different `field values` exist in different amounts. For example mesh will usual
       * `bone_weight` <sub><sup>since v2.1.0<sup/><sub/>
 
     * **per mesh bone:**
-      * `offset_matrix` <sub><sup>since v2.0.0<sup/><sub/>
+      * `m_offset_matrix` <sub><sup>since v2.2.0<sup/><sub/>
 
   * **per skeleton:**
 
