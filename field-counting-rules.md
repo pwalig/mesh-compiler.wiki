@@ -17,7 +17,7 @@ Different `field values` exist in different amounts. For example mesh will usual
       * `t`, `tangent` - tangent
       * `b`, `bitangent` - bitangent
       * `uv`, `tc`, `tex_coord`, `texture_coordinate` - texture coordinate / uv set
-      * `vertex_color` - vertex color 0 <sub><sup>since v1.1.0<sup/><sub/>
+      * `vertex_color` - vertex color <sub><sup>since v1.1.0<sup/><sub/>
       * `bone_id` <sub><sup>since v2.1.0<sup/><sub/>
       * `bone_weight` <sub><sup>since v2.1.0<sup/><sub/>
 
