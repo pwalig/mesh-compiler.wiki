@@ -7,8 +7,8 @@
 Program can be run with flags:  
 * `-f <format file>` - define path to .format file
 * `-d` - show debug messages
-* `-v` - show version
-* `--format`, `--debug`, `--version` alternative spellings for the above <sub><sup>since v2.2.0<sup/><sub/>
+* `--format`, `--debug` alternative spellings for the above <sub><sup>since v2.2.0<sup/><sub/>
+* `-v`, `--version` - show version <sub><sup>since v1.1.1<sup/><sub/>
 * `-h`, `--help` - print help message <sub><sup>since v2.2.0<sup/><sub/>
 
 default `<format file>` is `.format`
