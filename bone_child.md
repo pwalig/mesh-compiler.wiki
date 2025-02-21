@@ -9,3 +9,7 @@
     "available since": "v2.3.0"
 }
 ```
+
+## note
+
+I didn't bother to implement this one since you can retrieve bone hierarchy with `bone_parent`, apart from that: more often you will be using `m_bone_child` since in most files skeletons are associated with meshes.
