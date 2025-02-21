@@ -5,7 +5,7 @@
     "default type": "int4",
     "suffixes amount": 0,
     "max suffix values": { },
-    "counting group": "per mesh bone",
+    "counting group": "per bone",
     "available since": "v2.3.0"
 }
 ```
