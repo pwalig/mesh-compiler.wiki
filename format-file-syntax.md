@@ -151,7 +151,11 @@ Available `field types`:
 * [`bone_id`](https://github.com/pwalig/mesh-compiler/wiki/bone_id) - identifier of a bone that has an influence over the vertex <sub><sup>since v2.1.0<sup/><sub/>
 * [`bone_weight`](https://github.com/pwalig/mesh-compiler/wiki/bone_weight) - weight of an influence of the bone over the vertex <sub><sup>since v2.1.0<sup/><sub/>
 * [`off_matr`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`off_matrix`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`offset_matr`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix), [`offset_matrix`](https://github.com/pwalig/mesh-compiler/wiki/offset_matrix) - bone offset matrix <sub><sup>since v2.0.0<sup/><sub/>
+* [`bone_parent`](https://github.com/pwalig/mesh-compiler/wiki/bone_parent) <sub><sup>since v2.3.0<sup/><sub/>
+* [`bone_child`](https://github.com/pwalig/mesh-compiler/wiki/bone_child) <sub><sup>since v2.3.0<sup/><sub/>
 * [`m_off_matr`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix), [`m_off_matrix`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix), [`m_offset_matr`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix), [`m_offset_matrix`](https://github.com/pwalig/mesh-compiler/wiki/m_offset_matrix) - mesh bone offset matrix <sub><sup>since v2.2.0<sup/><sub/>
+* [`m_bone_parent`](https://github.com/pwalig/mesh-compiler/wiki/m_bone_parent) <sub><sup>since v2.3.0<sup/><sub/>
+* [`m_bone_child`](https://github.com/pwalig/mesh-compiler/wiki/m_bone_child) <sub><sup>since v2.3.0<sup/><sub/>
 
 * [`position_key`](https://github.com/pwalig/mesh-compiler/wiki/position_key) - position animation channel key-frame value <sub><sup>since v2.0.0<sup/><sub/>
 * [`rotation_key`](https://github.com/pwalig/mesh-compiler/wiki/rotation_key) - rotation animation channel key-frame value <sub><sup>since v2.0.0<sup/><sub/>
