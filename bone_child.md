@@ -1,4 +1,4 @@
-## `bone_parent`
+## `bone_child`
 
 ```.json
 {
