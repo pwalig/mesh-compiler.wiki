@@ -23,11 +23,19 @@ Different `field values` exist in different amounts. For example mesh will usual
 
     * **per mesh bone:**
       * `m_offset_matrix` <sub><sup>since v2.2.0<sup/><sub/>
+      * `m_bone_parent` <sub><sup>since v2.3.0<sup/><sub/>
+
+      * **per mesh bone child:**
+        * `m_bone_child` <sub><sup>since v2.3.0<sup/><sub/>
 
   * **per skeleton:**
 
     * **per bone:**
       * `offset_matrix` <sub><sup>since v2.0.0<sup/><sub/>
+      * `bone_parent` <sub><sup>since v2.3.0<sup/><sub/>
+
+      * **per bone child:**
+        * `bone_child` <sub><sup>since v2.3.0<sup/><sub/>
 
   * **per animation:**
     * `duration` <sub><sup>since v2.0.0<sup/><sub/>
