@@ -78,11 +78,13 @@ Just use one or more of the `pattern file naming parameters` in `output file nam
 
 Using `pattern file naming parameters` is highly advised unless you are sure that input file contains only one mesh / skeleton / animation or whatever else you are trying to extract the from input file.
 
-## Human readable output <sub><sup>since v2.2.0<sup/><sub/>
+## Print mode specifier <sub><sup>since v2.2.0<sup/><sub/>
 
 You can specify weather output file should be plain test or binary with following `key-words`:
-* `plainText`, `plain_text`, `plain-text` - outputs plain text file
-* `binary` - outputs binary file (default)
+* `plainText`, `plain_text`, `plain-text` - outputs plain text file <sub><sup>since v2.2.0<sup/><sub/>
+* `binary` - outputs binary file with system native endianness (default) <sub><sup>since v2.2.0<sup/><sub/>
+* `bigEndian` / `big-endian` / `big_endian` - outputs binary file in big endian <sub><sup>since v2.4.0<sup/><sub/>
+* `littleEndian` / `little-endian` / `little_endian` - outputs binary file in little endian <sub><sup>since v2.4.0<sup/><sub/>
 
 Put the `key-word` right after output file name.
 
@@ -91,6 +93,7 @@ If unspecified binary option will be selected.
 ### Examples
 * `begin file out.mesh plainText`
 * `begin file {animation}.anim binary`
+* `begin file {animation}.anim little-endian`
 
 # Preambles
 Preambles can be constructed form a set of `key-words`, `constants` and `unit names`.  
