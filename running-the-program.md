@@ -10,6 +10,7 @@ Program can be run with flags:
 * `--format`, `--debug` alternative spellings for the above <sub><sup>since v2.2.0<sup/><sub/>
 * `-v`, `--version` - show version <sub><sup>since v1.1.1<sup/><sub/>
 * `-h`, `--help` - print help message <sub><sup>since v2.2.0<sup/><sub/>
+* `-t`, `--thread` - run program on multiple threads (one thread per output file) <sub><sup>since v2.4.0<sup/><sub/>
 
 default `<format file>` is `.format`
 
